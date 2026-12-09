@@ -142,7 +142,7 @@
         :root {
             --bg: #030303;
             --fg: #fafafa;
-            --muted: #a3a3a3;
+            --muted: #e5e5e5;
             --gold: #d4af37;
             --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
             --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -191,11 +191,6 @@
             height: 100%;
             object-fit: cover;
             object-position: 50% 32%;
-            opacity: 0.62;
-            transition: opacity 0.7s var(--ease-out);
-        }
-        .shell:has(.face-hit:hover) .backdrop img {
-            opacity: 0.78;
         }
 
         .veil-top {
@@ -203,52 +198,19 @@
             inset: 0;
             z-index: 1;
             pointer-events: none;
-            background: linear-gradient(to bottom, rgba(3, 3, 3, 0.92) 0%, transparent 42%, transparent 55%, rgba(3, 3, 3, 0.55) 100%);
-        }
-        .veil-side {
-            position: absolute;
-            inset: 0;
-            z-index: 1;
-            pointer-events: none;
-            background: linear-gradient(to right, rgba(3, 3, 3, 0.82) 0%, transparent 48%, rgba(3, 3, 3, 0.42) 100%);
+            background:
+                radial-gradient(ellipse 62% 38% at 0% 0%, rgba(3, 3, 3, 0.56) 0%, rgba(3, 3, 3, 0.24) 50%, transparent 100%),
+                linear-gradient(to bottom, rgba(3, 3, 3, 0.38) 0%, rgba(3, 3, 3, 0.14) 14%, transparent 30%);
         }
         .veil-bottom {
             position: absolute;
             left: 0;
             right: 0;
             bottom: 0;
-            height: 55%;
+            height: 38%;
             z-index: 1;
             pointer-events: none;
-            background: linear-gradient(to top, #030303 0%, rgba(3, 3, 3, 0.85) 35%, transparent 100%);
-        }
-        .grain {
-            position: absolute;
-            inset: 0;
-            z-index: 2;
-            pointer-events: none;
-            opacity: 0.12;
-            mix-blend-mode: overlay;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-            background-size: 180px 180px;
-        }
-
-        /* Clickable figure zone on fine-pointer desktop only */
-        .face-hit {
-            display: none;
-        }
-        @media (hover: hover) and (pointer: fine) and (min-width: 768px) {
-            .face-hit {
-                display: block;
-                position: absolute;
-                top: 18%;
-                bottom: 18%;
-                left: 34%;
-                right: 34%;
-                z-index: 5;
-                cursor: pointer;
-                border-radius: 0.75rem;
-            }
+            background: linear-gradient(to top, rgba(3, 3, 3, 0.72) 0%, rgba(3, 3, 3, 0.42) 38%, rgba(3, 3, 3, 0.14) 70%, transparent 100%);
         }
 
         .content {
@@ -266,11 +228,6 @@
                 calc(clamp(1.25rem, 4vw, 2.5rem) + env(safe-area-inset-left, 0px));
             column-gap: 0.75rem;
             row-gap: 1rem;
-            pointer-events: none;
-        }
-        .content a,
-        .identity {
-            pointer-events: auto;
         }
 
         .top {
@@ -283,6 +240,7 @@
             opacity: 0;
             transform: translateY(10px);
             animation: rise 0.65s var(--ease-out) 0.08s forwards;
+            text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
         }
         h1 {
             font-family: var(--font-sans);
@@ -332,12 +290,12 @@
             font-weight: 600;
             letter-spacing: 0.14em;
             text-transform: uppercase;
-            border: 1px solid rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.22);
             border-radius: 999px;
-            background: rgba(255, 255, 255, 0.05);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
+            background: rgba(10, 10, 10, 0.42);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             transition:
                 color 0.25s ease,
                 border-color 0.25s ease,
@@ -348,16 +306,16 @@
         .actions a:hover,
         .actions a:focus-visible {
             color: #fff;
-            border-color: rgba(212, 175, 55, 0.5);
-            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(212, 175, 55, 0.6);
+            background: rgba(16, 16, 16, 0.62);
             box-shadow:
-                inset 0 1px 0 rgba(255, 255, 255, 0.1),
-                0 0 0 1px rgba(212, 175, 55, 0.12);
+                inset 0 1px 0 rgba(255, 255, 255, 0.12),
+                0 0 0 1px rgba(212, 175, 55, 0.15);
             transform: translateY(-1px);
         }
         .actions a:active {
             transform: translateY(0);
-            background: rgba(255, 255, 255, 0.08);
+            background: rgba(24, 24, 24, 0.68);
         }
         .actions a:focus-visible {
             outline: 2px solid var(--gold);
@@ -380,6 +338,7 @@
             width: 2.75rem;
             min-height: 2.75rem;
             color: var(--muted);
+            filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.65));
             transition: color 0.3s ease, transform 0.3s var(--ease-out);
         }
         .social a svg {
@@ -487,7 +446,6 @@
                 opacity: 1;
                 transform: none;
             }
-            .backdrop img { transition: none; }
             .social a { transition: color 0.2s ease; }
             .social a:hover, .social a:focus-visible { transform: none; }
             .actions a { transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease; }
@@ -507,12 +465,8 @@
             fetchpriority="high"
         >
         <div class="veil-top"></div>
-        <div class="veil-side"></div>
         <div class="veil-bottom"></div>
-        <div class="grain"></div>
     </div>
-
-    <a class="face-hit" href="https://x.com/artsabintsev" target="_blank" rel="me noopener noreferrer" tabindex="-1" aria-hidden="true" aria-label="Arthur Sabintsev on X"></a>
 
     <main class="content">
         <header class="top">
