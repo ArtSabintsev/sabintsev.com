@@ -1,131 +1,140 @@
 # Arthur Sabintsev
 
-> Physicist, engineer, and two-time founder. COO of Modern Intelligence (Sovereign: onboard targeting for unmanned systems). Previously co-founder & CEO of Grove (wound down 2026), the team behind Pocket Network. Contact: arthur.sabintsev@gmail.com.
+> Physicist, engineer, and two-time founder. COO of Modern Intelligence (Sovereign onboard targeting for unmanned systems) and founder of Gold Ranger Ventures (130+ shipped products since 2011). Previously co-founder and CEO of Grove (wound down Aug 2026), the team behind Pocket Network. Contact: arthur.sabintsev@gmail.com.
 
 ## About
-Arthur Ariel Sabintsev is a physicist turned software engineer turned two-time founder based in the Washington DC–Baltimore area. He started experimental nuclear physics research at Jefferson Lab, then left a fully funded PhD because he wanted to build, not publish. He is COO of [Modern Intelligence](https://modernintelligence.ai). The product is **Sovereign**: targeting software for unmanned systems. Manufacturers and integrators install it on UAVs, USVs, UUVs, and other unmanned vehicles. Sovereign runs on the vehicle’s computer. It detects, classifies, and tracks targets from the onboard cameras, keeps identity when the picture breaks up, and can run terminal guidance into impact. It keeps working when GPS is out and the radio is jammed (GNSS-denied / EW). Previously he was co-founder and CEO of [Grove](https://grove.city) (wound down 2026). His team built [Pocket Network](https://pocket.network) into a premier decentralized infrastructure protocol: $18M raised, over a trillion API requests processed, $1B+ market cap on multiple occasions, still running via the Pocket Network Foundation. Grove’s last chapter was agentic payments — AI agents and fans paying creators instantly with x402 micropayments.
+Arthur Ariel Sabintsev is a physicist, software engineer, and two-time founder based in the Washington DC-Baltimore area. He started in experimental nuclear physics research at Jefferson Lab and left a funded PhD track at The George Washington University to build software products.
 
-Career path: physics research → iOS engineering (Fueled, Shelby.tv) → mobile leadership (ID.me, Washington Post Arc XP, Capital One) → decentralized infrastructure (Grove / Pocket) → defense AI (Modern Intelligence).
+He is COO of [Modern Intelligence](https://modernintelligence.ai/). The product is **Sovereign**: onboard targeting software that manufacturers and integrators install on UAVs, USVs, UUVs, and other unmanned vehicles. Sovereign runs on the vehicle computer, detects, classifies, and tracks targets from onboard cameras, maintains identity when the picture breaks up, and runs terminal guidance into impact in GNSS-denied and EW conditions.
+
+He also runs [Gold Ranger Ventures](https://goldranger.xyz/), his private studio for advisory, incubation, and early investments (130+ shipped products since 2011; $28M+ raised across equity and token rounds; formerly iOSConsultant.com). Current live studio projects include [Jewish Mythology](https://jewishmythology.com/), [OptOut.cash](https://optout.cash/), and [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby).
+
+Previously he was co-founder and CEO of [Grove](https://grove.city) (wound down Aug 2026). His team built [Pocket Network](https://pocket.network) into a decentralized RPC infrastructure protocol ($18M raised, over a trillion API requests processed, $1B+ market cap on multiple occasions, still running via the Pocket Network Foundation). Grove's final chapter focused on agentic payments, letting AI agents and fans pay creators instantly with x402 micropayments.
+
+Career path: physics research -> iOS engineering (Fueled, Shelby.tv) -> mobile leadership (ID.me, The Washington Post Arc XP, Capital One) -> decentralized infrastructure (Grove / Pocket Network) -> defense AI (Modern Intelligence).
 
 ## Current Work
 
 ### Modern Intelligence
-- **Role:** COO (Chief Operating Officer). Also Board Observer (Sep 2026–present).
-- **Website:** [modernintelligence.ai](https://modernintelligence.ai)
-- **Product:** **Sovereign** — onboard targeting software for unmanned systems. OEMs and integrators drop it onto UAVs, USVs, UUVs, and other unmanned vehicles. It runs on the vehicle’s computer: automatic target recognition (detect, classify, track), identity when the picture breaks up, and terminal guidance into impact. Works in GNSS-denied / EW conditions (GPS out, radio jammed) on any airframe.
-- **Customers / contracts:** Department of War contracts, including Air Force Special Operations and SOCOM.
-- **Capital:** more than $12 million from Bedrock, Vine, Contrary, Air Street, Caffeinated, Champion Hill, Swell, Myelin, and others.
+- **Role:** COO (Chief Operating Officer) and Board Observer (Sep 2026-present).
+- **Website:** [modernintelligence.ai](https://modernintelligence.ai/)
+- **Product:** **Sovereign**, onboard targeting software for unmanned systems. OEMs and integrators install it on UAVs, USVs, UUVs, and other unmanned vehicles. It runs on the vehicle computer for automatic target recognition (detect, classify, track), target identity through picture breakup, and terminal guidance into impact in GNSS-denied and EW conditions.
+- **Customers / contracts:** Department of War contracts, including Air Force Special Operations (AFSOC) and SOCOM.
+- **Capital:** More than $12 million raised from Bedrock, Vine, Contrary, Air Street, Caffeinated, Champion Hill, Swell, Myelin, and others.
 
 ### Venture Studio
-- **Studio:** [Gold Ranger Ventures](https://goldranger.xyz)
-- **Scope:** investing, advising, incubation (founder since ~2011; earlier iOS consulting roots)
+- **Studio:** [Gold Ranger Ventures](https://goldranger.xyz/) (founded 2011; formerly iOSConsultant.com).
+- **Scope:** Advisory, incubation, and early investments.
+- **Track record:** 130+ shipped products across 15+ years; $28M+ raised across equity and token rounds; $1B+ market cap built.
+- **Contact:** [hello@goldranger.xyz](mailto:hello@goldranger.xyz)
 
-### Incubations
-- [Jewish Mythology](https://jewishmythology.com) (currently incubating — an AI-searchable reference library for Jewish mythological texts)
-- [Commander Spellbook](https://commanderspellbook.com) (built and sold, 2020–2021 — a combo search engine for Magic: The Gathering's Commander format)
+### Live Studio Projects & Prior Incubations
+- [Jewish Mythology](https://jewishmythology.com/) (Live, 2026-present): Jewish myths and folklore drawn from Midrash, Talmud, Zohar, and Apocrypha, searchable across primary sources.
+- [OptOut.cash](https://optout.cash/) (Live, 2026-present): Plain-English Bitcoin valuation and market-structure tool tracking realized price, 200-week moving average, 4-year halving cycles, power-law trends, and live liquidation levels.
+- [Roblox: Extreme Zoo Obby](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby) (Live, 2026-present): Free-to-play climbing game across 16 sculpted animal mountains.
+- [Phonetic Russian Keyboard](https://sabintsev.com/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
+- [Commander Spellbook](https://commanderspellbook.com) (Incubated and sold, 2020-2021): Combo search engine for Magic: The Gathering's Commander format.
 
 ## Career History
 
 ### Grove / Pocket Network
-- **Grove** — Co-founder and CEO (prev. COO). Wound down in 2026. His team built Pocket Network into a premier decentralized infrastructure protocol. Last chapter: agentic payments — AI agents and fans paid creators instantly using x402 micropayments.
-- **Pocket Network** — decentralized RPC / data access; $18M raised; over a trillion API requests; $1B+ market cap on multiple occasions; still running via the [Pocket Network Foundation](https://pocket.network).
-- **Scale (Pocket era):** 100+ person organization across 17 countries; partnerships including Google Cloud, Coinbase, Ripple, Aave, Polygon, Frax, and others; major network upgrades, validator migrations, and economics revisions
+- **Grove:** Co-founder and CEO (previously COO). Wound down Aug 2026. Final chapter focused on x402 agentic micropayments on Base and USDC.
+- **Pocket Network:** Decentralized RPC and blockchain data access; $18M raised; over a trillion API requests processed; $1B+ market cap on multiple occasions; continues via the [Pocket Network Foundation](https://pocket.network).
+- **Scale (Pocket era):** 100+ person organization across 17 countries; partnerships including Google Cloud, Coinbase, Ripple, Aave, Polygon, and Frax; major network upgrades, validator migrations, and protocol economics revisions.
 - **Websites:** [grove.city](https://grove.city) (historical), [pocket.network](https://pocket.network)
 
-### Capital One (Aug 2018–Feb 2022) — McLean, VA
-Accountable engineering leadership across mobile product and platform:
+### Capital One (Aug 2018-Feb 2022, McLean, VA)
+Mobile product and platform engineering leadership across iOS and Android:
 
-- **Senior Manager, Mobile Payments** (Aug 2018–Dec 2019) — AutoPay, small-business card payments integration, 100% VoiceOver coverage on payments features, credit-limit-increase-on-payment flows
-- **Head of Mobile Platform** (Dec 2019–Nov 2020) — cut average iOS app size ~470 MB → ~170 MB; launch time ~13 s → ~3 s; led ~800-file Objective-C → Swift conversion; UIWebView → WKWebView migrations; App Store release sign-off; ownership tooling for 3000+ unowned files; GitHub-triggered beta/ad-hoc deploys; sandbox API monitoring dashboard
-- **Head of Mobile Payments** (Nov 2020–Oct 2021) — accountable eng lead for credit-card payments on Android & iOS (one-time pay, AutoPay, remediation, etc.); multi-team people leader
-- **Head of Mobile Growth Initiatives** (Oct 2021–Feb 2022) — new growth on Android & iOS (cross-sell, referrals, Capital One Shopping, etc.)
+- **Senior Manager, Mobile Payments** (Aug 2018-Dec 2019): AutoPay, small-business card payments integration, 100% VoiceOver coverage on payments flows, and credit-limit-increase-on-payment flows.
+- **Head of Mobile Platform** (Dec 2019-Nov 2020): Cut average iOS app size from ~470 MB to ~170 MB and launch time from ~13 s to ~3 s; led an ~800-file Objective-C to Swift migration; UIWebView to WKWebView migrations; App Store release sign-off; ownership tooling for 3,000+ unowned files; GitHub-triggered beta/ad-hoc deploys; sandbox API monitoring dashboard.
+- **Head of Mobile Payments** (Nov 2020-Oct 2021): Multi-team engineering lead for credit-card payments on Android and iOS, covering one-time payments, AutoPay, and remediation workflows.
+- **Head of Mobile Growth Initiatives** (Oct 2021-Feb 2022): New growth initiatives on Android and iOS including cross-sell, referrals, and Capital One Shopping integrations.
 - **Website:** [capitalone.com](https://capitalone.com)
 
-### The Washington Post / Arc XP (Jul 2015–Aug 2018)
-- **Role:** Led Arc XP Mobile — The Washington Post’s publishing SaaS platform
-- Built and led mobile apps for other publishers on Arc, including Los Angeles Times, New York Daily News, Chicago Tribune, Boston Globe, The Globe and Mail, Salt Lake Tribune, Raycom Media (40+ local news apps), Alaska Dispatch News / Arctic Now, Infobae Argentina & America
-- Earlier on the New Experiences team: Floppy Candidate, Washington Post Live, PostRecruit, Uber trip experience in the flagship app; also flagship news apps and shared iOS libraries
+### The Washington Post / Arc XP (Jul 2015-Aug 2018)
+- **Role:** Head of Mobile Engineering for Arc XP Mobile, The Washington Post's publishing SaaS platform.
+- Built and led mobile apps for partner publishers on Arc, including Los Angeles Times, New York Daily News, Chicago Tribune, Boston Globe, The Globe and Mail, Salt Lake Tribune, Raycom Media (40+ local news apps), Alaska Dispatch News / Arctic Now, and Infobae Argentina and America.
+- Earlier on the New Experiences team: Floppy Candidate, Washington Post Live, PostRecruit, Uber trip experience in the flagship app, flagship news apps, and shared iOS libraries.
 - **Websites:** [washingtonpost.com](https://washingtonpost.com), [arcxp.com](https://www.arcxp.com)
 
-### ID.me (Apr 2013–Jul 2015) — Washington, DC
-- **Role:** First mobile engineer, later Lead Mobile Architect — owned mobile development, design, and PM across the product portfolio
-- Helped raise the $10M Series A (client/partner/investor travel with the founder); company growth past 1M users
-- Shipped closed-source libraries, enterprise apps, and App Store products; managed in-house engineers and agencies
+### ID.me (Apr 2013-Jul 2015, Washington, DC)
+- **Role:** First mobile engineer, later Lead Mobile Architect, owning mobile engineering, design, and product management across the mobile portfolio.
+- Helped raise the $10M Series A alongside the founder and scaled the product past 1M users.
+- Shipped closed-source SDKs, enterprise apps, and App Store products while managing in-house engineers and external agencies.
 - **Website:** [id.me](https://id.me)
 
-### Earlier engineering
-- **Shelby.tv** (Apr 2012–Apr 2013, NYC) — Senior iOS Engineer; video playback and caching; company later acquired by Samsung (2014)
-- **Fueled** (Jun 2011–Apr 2012, NYC) — Senior iOS Engineer; developed, maintained, and consulted on many apps
+### Earlier Engineering
+- **Shelby.tv** (Apr 2012-Apr 2013, NYC): Senior iOS Engineer focused on video playback and caching; company later acquired by Samsung (2014).
+- **Fueled** (Jun 2011-Apr 2012, NYC): Senior iOS Engineer building and advising on consumer mobile apps.
 
-### Physics and research (2007–2011)
-- **Jefferson Lab** (May 2008–May 2011, Newport News, VA) — experimental nuclear physicist; CLAS6 time-of-flight calibrations; linear polarization for photoproduction (g9a/FROST); talks/posters at APS, DNP, MENU, Hadron Spectroscopy, etc.
-- **University of Glasgow** (May–Aug 2009) — software suite to extract linear polarization data (0.7–2.4 GeV) for baryon spectroscopy at JLab
-- **The George Washington University** — Graduate Research Assistant (experimental nuclear physics, quantum computing, physics education); Graduate Teaching Assistant for Intro Astronomy, Intro Physics, Intermediate Physics Lab
-- **University of Maryland Medical Center** (Jun 2007–May 2008) — Medical Physics Research Fellow; C++/MATLAB software for 4D lung-tumor data used in radiation dosage planning
+### Physics and Research (2007-2011)
+- **Jefferson Lab** (May 2008-May 2011, Newport News, VA): Experimental nuclear physicist; CLAS6 time-of-flight calibrations; linear polarization extraction for photoproduction (g9a/FROST); talks and posters at APS, DNP, MENU, and Hadron Spectroscopy conferences.
+- **University of Glasgow** (May-Aug 2009): Built software suite to extract linear polarization data (0.7-2.4 GeV) for baryon spectroscopy at Jefferson Lab.
+- **The George Washington University:** Graduate Research Assistant (experimental nuclear physics, quantum computing, physics education); Graduate Teaching Assistant for Intro Astronomy, Intro Physics, and Intermediate Physics Lab.
+- **University of Maryland Medical Center** (Jun 2007-May 2008): Medical Physics Research Fellow building C++ and MATLAB software for 4D lung-tumor imaging data used in radiation dosage planning.
 
 ## Education
 
 ### The George Washington University
-- **M.Sc., Experimental Nuclear Physics** (2008–2011) — fully funded PhD track; left with a master’s to pursue product and engineering
-- **B.S., Biophysics** (2004–2008)
+- **M.Sc., Experimental Nuclear Physics** (2008-2011): Funded PhD track; left with a master's degree to pursue product engineering.
+- **B.S., Biophysics** (2004-2008)
 
-## Open source (selected)
-Active on [GitHub](https://github.com/ArtSabintsev) since 2011 (60+ public repos). Notable Swift/iOS libraries (stars approximate):
+## Open Source (Selected)
+Active on [GitHub](https://github.com/ArtSabintsev) since 2011 (60+ public repositories). Notable Swift/iOS libraries:
 
 | Project | Focus |
 | --- | --- |
-| [Siren](https://github.com/ArtSabintsev/Siren) / [Harpy](https://github.com/ArtSabintsev/Harpy) | In-app version update prompts (thousands of stars) |
+| [Siren](https://github.com/ArtSabintsev/Siren) / [Harpy](https://github.com/ArtSabintsev/Harpy) | In-app version update prompts |
 | [FontBlaster](https://github.com/ArtSabintsev/FontBlaster) | Programmatic custom font loading (iOS/macOS/tvOS) |
 | [Zephyr](https://github.com/ArtSabintsev/Zephyr) | UserDefaults sync over iCloud |
-| [Guitar](https://github.com/ArtSabintsev/Guitar) | Cross-platform string / regex library in Swift |
+| [Guitar](https://github.com/ArtSabintsev/Guitar) | Cross-platform string and regex library in Swift |
 | [UIFloatLabelTextField](https://github.com/ArtSabintsev/UIFloatLabelTextField) / TextView | Float-label UI pattern |
 | [Freedom](https://github.com/ArtSabintsev/Freedom) | Open URLs in third-party browsers via custom UIActivity |
 
-## Teaching, community, and publications
+## Board, Teaching, and Publications
 
-### Teaching & volunteer
-- **Modern Intelligence** — Board Observer (Sep 2026–present)
-- **Grove** — Board Member, Science and Technology (Aug 2023–Aug 2026); ended when the company wound down
-- **General Assembly** (Nov 2013–Jan 2017) — instructor and resident-expert panelist. Courses: Introduction to Mobile Design for American University, Mobile Development for Non-Programmers, iOS Mobile App Design, iOS Mobile App Development, and a 12-week part-time Swift course
-- **Betamore** (Jan 2016–Jun 2017) — mobile development instructor (same material as the General Assembly courses)
-- **Packt Publishing** (Jul 2016–Oct 2017) — technical reviewer for *Swift 3: New Features* and *Mastering Swift 4*
-- **Mozilla** (Aug 2006–Oct 2017) — Firefox add-ons: Email This!, Email Yourself!, FacePAD, Buzz It!, MySpacePAD
+### Board & Governance
+- **Modern Intelligence:** Board Observer (Sep 2026-present).
+- **Grove:** Board Member, Science and Technology (Aug 2023-Aug 2026; concluded when the company wound down).
 
-### Selected physics publications / notes
-Listed on LinkedIn:
+### Teaching & Community
+- **General Assembly** (Nov 2013-Jan 2017): Instructor and resident-expert panelist teaching Introduction to Mobile Design for American University, Mobile Development for Non-Programmers, iOS Mobile App Design, iOS Mobile App Development, and a 12-week part-time Swift course.
+- **Betamore** (Jan 2016-Jun 2017): Mobile development instructor.
+- **Packt Publishing** (Jul 2016-Oct 2017): Technical reviewer for *Swift 3: New Features* and *Mastering Swift 4*.
+- **Mozilla** (Aug 2006-Oct 2017): Author of Firefox add-ons Email This!, Email Yourself!, FacePAD, Buzz It!, and MySpacePAD.
+
+### Selected Physics Publications & Notes
 - Determination of the Linear Polarization of the Hall-B Tagged Photon Beam at Jefferson Lab (AIP, Oct 2011)
 - Time-of-Flight Calibration for Photoproduction Experiments (Hall-B CLAS-Note, Sep 2010)
 - A Preliminary Investigation of Linear Polarization in g9a/FROST (Hall-B CLAS-Note, Apr 2010)
 - Determination of the linear polarization for pseudoscalar meson photoproduction (Bulletin of the American Physical Society, Feb 2010)
 - Determination of the linear polarization of the Hall B tagged photon beam at JLab (Bulletin of the American Physical Society, Oct 2009)
-- Paddle-to-Paddle Delay Calibration for Photons (Hall-B CLAS-Note, Sep 2009) — CLAS time-of-flight paddle calibration for the FROST experiment
+- Paddle-to-Paddle Delay Calibration for Photons (Hall-B CLAS-Note, Sep 2009): CLAS time-of-flight paddle calibration for the FROST experiment
 
-### Recommendations
-LinkedIn lists four recommendations. Two are public without signing in: Edgar Navarro (collaborated at Grove; operations, teams, and a fundraise deck) and Mac Bellingrath (iOS lead work together at The Washington Post).
-
-## Skills and focus areas
-iOS/Swift/Objective-C and mobile platforms; mobile payments and commerce; digital identity; decentralized infrastructure and blockchain RPC; onboard targeting for unmanned systems (Sovereign: ATR, identity, terminal guidance, GNSS-denied / EW, UAV/USV/UUV); AI agentic payments (x402, AP2, USDC settlement); experimental/nuclear physics; teaching and open source; people leadership and multi-team engineering orgs.
+## Skills and Focus Areas
+iOS/Swift/Objective-C and mobile platforms; mobile payments and commerce; digital identity; decentralized infrastructure and blockchain RPC; onboard targeting for unmanned systems (Sovereign: ATR, identity, terminal guidance, GNSS-denied / EW, UAV/USV/UUV); AI agentic payments (x402, AP2, USDC settlement); experimental nuclear physics; teaching and open source; multi-team engineering leadership.
 
 ## Languages
-- English — native or bilingual
-- Russian — native or bilingual
+- English: native or bilingual
+- Russian: native or bilingual
 
 ## Location
-Washington DC–Baltimore area, United States
+Washington DC-Baltimore area, United States
 
 ## Social Profiles
-- [LinkedIn](https://linkedin.com/in/artsabintsev) — full professional history (~8K followers, 500+ connections). Public top card: Modern Intelligence and The George Washington University. Washington DC–Baltimore Area.
+- [LinkedIn](https://linkedin.com/in/artsabintsev)
 - [X / Twitter](https://x.com/artsabintsev)
-- [GitHub](https://github.com/ArtSabintsev) — open source (active since 2011; 60+ public repos)
+- [GitHub](https://github.com/ArtSabintsev) (active since 2011; 60+ public repos)
 - Email: [arthur.sabintsev@gmail.com](mailto:arthur.sabintsev@gmail.com)
 
 ## Website
-- **URL:** [sabintsev.com](https://sabintsev.com)
+- **URL:** [sabintsev.com](https://sabintsev.com/)
 - **Type:** Personal homepage
-- **Content:** Portrait homepage. Links for Modern Intelligence and Venture Studio (Gold Ranger Ventures). Social icons (LinkedIn, X, GitHub, email)
+- **Content:** Portrait homepage linking to Modern Intelligence, Gold Ranger Ventures (Venture Studio), and social channels (LinkedIn, X, GitHub, email).
 - **Agent files:** [llms.txt](https://sabintsev.com/llms.txt), [llms-full.txt](https://sabintsev.com/llms-full.txt), [ai.txt](https://sabintsev.com/ai.txt)
 - **Markdown:** [index.md](https://sabintsev.com/index.md) (also via `Accept: text/markdown` on `/`)
 - **API catalog (RFC 9727):** [/.well-known/api-catalog](https://sabintsev.com/.well-known/api-catalog)
 - **Agent skills:** [/.well-known/agent-skills/index.json](https://sabintsev.com/.well-known/agent-skills/index.json)
-- **Auth posture:** [auth.md](https://sabintsev.com/auth.md) — public read-only; no OAuth/OIDC on this origin
+- **Auth posture:** [auth.md](https://sabintsev.com/auth.md) (public read-only; no OAuth/OIDC on this origin)
 - **WebMCP:** `get_profile`, `get_contact`, `list_links` when the browser supports `navigator.modelContext`

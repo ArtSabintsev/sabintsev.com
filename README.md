@@ -1,10 +1,10 @@
 # sabintsev.com
 
-Personal homepage for Arthur Sabintsev. Live at [sabintsev.com](https://sabintsev.com).
+Personal homepage for Arthur Sabintsev. Live at [sabintsev.com](https://sabintsev.com/).
 
 ## What it is
 
-A single-file static personal site in a full-bleed portrait style: large photo background, name and role, Modern Intelligence / Venture Studio, and social links (LinkedIn, X, GitHub, email).
+A single-file static personal site in a full-bleed portrait style: large photo background, name and role, Modern Intelligence and Venture Studio links, and social links (LinkedIn, X, GitHub, email).
 
 ## Local development
 
@@ -14,18 +14,16 @@ No build step. From the repo root:
 python3 -m http.server 8080
 ```
 
-Open [http://localhost:8080](http://localhost:8080).
-
-Or open `index.html` directly in a browser.
+Open [http://localhost:8080](http://localhost:8080), or open `index.html` directly in a browser.
 
 ## Deploy
 
-Pushing to `master` on `origin` publishes via GitHub Pages (`CNAME` → sabintsev.com).
+Pushing to `master` on `origin` publishes via GitHub Pages (`CNAME` -> `sabintsev.com`).
 
-DNS and CDN sit on **Cloudflare** (orange-cloud proxy in front of GitHub Pages). Agent-facing response headers and `Accept: text/markdown` negotiation are handled by the Worker in `cloudflare/agent-edge/`:
+DNS and CDN sit on **Cloudflare** (orange-cloud proxy in front of GitHub Pages). Agent-facing response headers, security headers, and `Accept: text/markdown` negotiation are handled by the Worker in `cloudflare/agent-edge/`:
 
 ```sh
-cd cloudflare/agent-edge && wrangler deploy
+cd cloudflare/agent-edge && npx wrangler deploy
 ```
 
 ### DNS for AI Discovery (DNS-AID)
@@ -34,16 +32,18 @@ DNS-AID records are **not** in this repo (they live in the Cloudflare DNS zone).
 
 ## Structure
 
-- `index.html` — page + styles + SEO/JSON-LD + WebMCP tools
-- `index.md` — markdown homepage (`Accept: text/markdown` via Worker)
-- `images/backdrop.jpg` — full-bleed portrait
-- `apps/phonetic-russian-keyboard/` — public App Store Support + Privacy pages (GitHub Pages; must stay public)
-- `llms.txt`, `llms-full.txt`, `ai.txt` — agent-readable public summary
-- `auth.md` — agent auth posture (public site; no OAuth on this origin)
-- `robots.txt`, `sitemap.xml` — crawl metadata + Content Signals
-- `.well-known/api-catalog` — RFC 9727 linkset
-- `.well-known/agent-skills/` — skills discovery index + `sabintsev-profile` skill
-- `cloudflare/agent-edge/` — Worker: Link headers + markdown negotiation
+- `index.html`: page, styles, SEO/JSON-LD, and WebMCP tools
+- `404.html`: dark not-found page matching `index.html`
+- `index.md`: markdown homepage (`Accept: text/markdown` via Worker)
+- `images/backdrop.jpg`, `images/og-card.jpg`, `images/apple-touch-icon.png`: EXIF-stripped portrait, 1200x630 social card, and touch icon
+- `favicon.ico`, `CNAME`, `.nojekyll`, `BingSiteAuth.xml`, `ecfca83172badb060b10d79a10df3e06.txt`: site root icons, Pages config, and search verification files
+- `apps/phonetic-russian-keyboard/`: public App Store Support and Privacy pages (must stay public)
+- `llms.txt`, `llms-full.txt`, `ai.txt`: agent-readable public summary
+- `auth.md`: agent auth posture (public site; no OAuth on this origin)
+- `robots.txt`, `sitemap.xml`: crawl metadata and Content Signals
+- `.well-known/api-catalog`: RFC 9727 linkset
+- `.well-known/agent-skills/`: skills discovery index and `sabintsev-profile` skill
+- `cloudflare/agent-edge/`: Worker for Link headers, security headers, and markdown negotiation
 
 ## Intentionally not published
 

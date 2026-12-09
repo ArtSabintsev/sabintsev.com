@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Found | Arthur Sabintsev</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#030303">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <style>
+        :root {
+            --bg: #030303;
+            --fg: #fafafa;
+            --muted: #a3a3a3;
+            --gold: #d4af37;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body {
+            min-height: 100dvh;
+            background: var(--bg);
+            color: var(--fg);
+            font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            gap: 1rem;
+        }
+        .code {
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+        h1 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+        p {
+            color: var(--muted);
+            font-size: 0.98rem;
+            max-width: 28rem;
+            line-height: 1.55;
+        }
+        a {
+            margin-top: 0.5rem;
+            display: inline-flex;
+            align-items: center;
+            min-height: 2.75rem;
+            padding: 0.65rem 1.35rem;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--fg);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        a:hover, a:focus-visible {
+            border-color: rgba(212, 175, 55, 0.55);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        a:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            a { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <p class="code">404</p>
+        <h1>Page not found</h1>
+        <p>The page you requested does not exist on sabintsev.com.</p>
+        <a href="/">Return home</a>
+    </main>
+</body>
+</html>

@@ -1,34 +1,37 @@
 # Arthur Sabintsev
 
-> Physicist, engineer, and two-time founder. COO of Modern Intelligence (Sovereign: onboard targeting for unmanned systems). Previously co-founder & CEO of Grove (wound down 2026), the team behind Pocket Network. Contact: arthur.sabintsev@gmail.com.
+> Physicist, engineer, and two-time founder. COO of Modern Intelligence (Sovereign onboard targeting for unmanned systems) and founder of Gold Ranger Ventures (130+ shipped products since 2011). Previously co-founder and CEO of Grove (wound down Aug 2026), the team behind Pocket Network. Contact: arthur.sabintsev@gmail.com.
 
 ## About
-Arthur Ariel Sabintsev is a physicist turned engineer turned founder (Washington DC–Baltimore). He started experimental nuclear physics research at Jefferson Lab, then left a fully funded PhD because he wanted to build, not publish. He is COO of [Modern Intelligence](https://modernintelligence.ai). The product is **Sovereign**: onboard targeting software that manufacturers and integrators install on UAVs, USVs, UUVs, and other unmanned vehicles. It runs on the vehicle’s computer — detect, classify, and track from onboard cameras, keep identity when the picture breaks up, terminal guidance into impact — and keeps working when GPS is out and the radio is jammed (GNSS-denied / EW). Previously he co-founded [Grove](https://grove.city) (wound down 2026) and built [Pocket Network](https://pocket.network) into a premier decentralized infrastructure protocol ($18M raised, trillion+ API requests, $1B+ market cap, still running). Grove’s last chapter was x402 agentic micropayments. Full bio: [llms-full.txt](https://sabintsev.com/llms-full.txt).
+Arthur Ariel Sabintsev is a physicist, software engineer, and two-time founder based in the Washington DC-Baltimore area. He started in experimental nuclear physics research at Jefferson Lab and left a funded PhD track at The George Washington University to build software products. He is COO of [Modern Intelligence](https://modernintelligence.ai/), whose product **Sovereign** is onboard targeting software installed on UAVs, USVs, UUVs, and other unmanned vehicles. Sovereign runs on the vehicle computer to detect, classify, and track targets from onboard cameras, maintain target identity through picture breakup, and run terminal guidance into impact in GNSS-denied and EW conditions. He also runs [Gold Ranger Ventures](https://goldranger.xyz/), his private studio for advisory, incubation, and early investments (130+ shipped products since 2011; $28M+ raised across equity and token rounds). Previously he co-founded [Grove](https://grove.city) (wound down Aug 2026) and built [Pocket Network](https://pocket.network) ($18M raised, trillion+ API requests, $1B+ market cap, continuing via the Pocket Network Foundation). Grove's final chapter focused on x402 agentic micropayments. Full bio: [llms-full.txt](https://sabintsev.com/llms-full.txt).
 
 ## Building
-- [Modern Intelligence](https://modernintelligence.ai) (COO; Board Observer since Sep 2026) — Sovereign onboard targeting for unmanned systems (ATR, terminal guidance, GNSS-denied / EW); DoW contracts including AFSOC and SOCOM; $12M+ raised (Bedrock, Vine, Contrary, Air Street, Caffeinated, Champion Hill, Swell, Myelin, and others)
+- [Modern Intelligence](https://modernintelligence.ai/) (COO; Board Observer since Sep 2026): Sovereign onboard targeting for unmanned systems (ATR, terminal guidance, GNSS-denied / EW); DoW contracts including AFSOC and SOCOM; $12M+ raised (Bedrock, Vine, Contrary, Air Street, Caffeinated, Champion Hill, Swell, Myelin, and others).
 
 ## Venture Studio
-- [Gold Ranger Ventures](https://goldranger.xyz) (venture studio LLC — investing, advising, incubation)
+- [Gold Ranger Ventures](https://goldranger.xyz/) (founded 2011; formerly iOSConsultant.com): advisory, incubation, and early investments. 130+ shipped products across 15+ years; $28M+ raised across equity and token rounds. Contact: hello@goldranger.xyz.
 
-## Incubating
-- [Jewish Mythology](https://jewishmythology.com) (Currently incubating — AI-searchable reference library for Jewish mythological texts)
-- [Commander Spellbook](https://commanderspellbook.com) (Incubated and sold, 2020–2021 — combo search engine for Magic: The Gathering)
+## Live Studio Projects
+- [Jewish Mythology](https://jewishmythology.com/) (Live, 2026-present): Jewish myths and folklore drawn from Midrash, Talmud, Zohar, and Apocrypha, searchable across primary sources.
+- [OptOut.cash](https://optout.cash/) (Live, 2026-present): Plain-English Bitcoin valuation and market-structure tool tracking realized price, 200-week moving average, 4-year halving cycles, power-law trends, and live liquidation levels.
+- [Roblox: Extreme Zoo Obby](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby) (Live, 2026-present): Free-to-play climbing game across 16 sculpted animal mountains.
+- [Phonetic Russian Keyboard](https://sabintsev.com/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
+- [Commander Spellbook](https://commanderspellbook.com) (Incubated and sold, 2020-2021): Combo search engine for Magic: The Gathering's Commander format.
 
 ## Previously
-- [Grove](https://grove.city) (co-founder & CEO; wound down 2026) — Pocket Network; last chapter was x402 agentic micropayments
-- [Pocket Network](https://pocket.network) (co-founded; $18M raised; trillion+ API requests; $1B+ market cap; continues via the Foundation)
-- [Capital One](https://capitalone.com) (2018–2022; led Payments)
-- [Washington Post](https://washingtonpost.com) / Arc XP Mobile (2015–2018, publishing SaaS)
-- [ID.me](https://id.me) (2013–2015, first mobile engineer; helped raise the $10M Series A)
-- Shelby.tv, Fueled (senior iOS); Jefferson Lab / GW / UMMC (physics & medical physics research)
+- [Grove](https://grove.city) (co-founder and CEO; wound down Aug 2026): built Pocket Network; final chapter focused on x402 agentic micropayments.
+- [Pocket Network](https://pocket.network) (co-founded; $18M raised; trillion+ API requests; $1B+ market cap; continues via the Pocket Network Foundation).
+- [Capital One](https://capitalone.com) (2018-2022): led Mobile Payments, Mobile Platform, and Mobile Growth Initiatives.
+- [The Washington Post](https://washingtonpost.com) / Arc XP Mobile (2015-2018): publishing SaaS mobile apps.
+- [ID.me](https://id.me) (2013-2015): first mobile engineer; helped raise the $10M Series A.
+- Shelby.tv, Fueled (senior iOS); Jefferson Lab, University of Glasgow, The George Washington University, and UMMC (physics and medical physics research).
 
 ## Education
-- M.Sc. Experimental Nuclear Physics, George Washington University (2008–2011)
-- B.S. Biophysics, George Washington University (2004–2008)
+- M.Sc. Experimental Nuclear Physics, The George Washington University (2008-2011)
+- B.S. Biophysics, The George Washington University (2004-2008)
 
 ## Open source
-- [GitHub](https://github.com/ArtSabintsev) — Siren/Harpy, FontBlaster, Zephyr, Guitar, and other iOS/Swift libraries
+- [GitHub](https://github.com/ArtSabintsev): Siren/Harpy, FontBlaster, Zephyr, Guitar, and other Swift/iOS libraries.
 
 ## Connect
 - [LinkedIn](https://linkedin.com/in/artsabintsev)
@@ -41,4 +44,4 @@ Arthur Ariel Sabintsev is a physicist turned engineer turned founder (Washington
 - [Full summary](https://sabintsev.com/llms-full.txt)
 - [API catalog](https://sabintsev.com/.well-known/api-catalog)
 - [Agent skills](https://sabintsev.com/.well-known/agent-skills/index.json)
-- [auth.md](https://sabintsev.com/auth.md) — public site; no OAuth on this origin
+- [auth.md](https://sabintsev.com/auth.md): public site; no OAuth on this origin
