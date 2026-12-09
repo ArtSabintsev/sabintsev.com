@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arthur Sabintsev</title>
     <meta name="description" content="Arthur Sabintsev — physicist, engineer, two-time founder. COO of Modern Intelligence (Sovereign: onboard targeting for unmanned systems). Open to email.">
-    <meta name="keywords" content="Arthur Sabintsev, Arthur Ariel Sabintsev, Modern Intelligence, Sovereign, onboard targeting, UAV, USV, UUV, ATR, automatic target recognition, terminal guidance, GNSS-denied, EW, counter-UAS, Grove co-founder, Pocket Network, founder, physicist, engineer, Gold Ranger Ventures">
+    <meta name="keywords" content="Arthur Sabintsev, Arthur Ariel Sabintsev, Modern Intelligence, Sovereign, onboard targeting, UAV, USV, UUV, ATR, automatic target recognition, terminal guidance, GNSS-denied, EW, counter-UAS, Grove co-founder, Pocket Network, founder, physicist, engineer, Gold Ranger Ventures, Venture Studio">
     <meta name="author" content="Arthur Ariel Sabintsev">
     <meta name="theme-color" content="#030303">
     <meta name="color-scheme" content="dark">
@@ -64,6 +64,14 @@
             "name": "Modern Intelligence",
             "url": "https://modernintelligence.ai"
           },
+          "affiliation": [
+            {
+              "@type": "Organization",
+              "name": "Gold Ranger Ventures",
+              "alternateName": "Venture Studio",
+              "url": "https://goldranger.xyz"
+            }
+          ],
           "description": "Physicist, engineer, and two-time founder. Left a fully funded experimental nuclear physics PhD to build, not publish. COO of Modern Intelligence. Product is Sovereign: onboard targeting software for UAVs, USVs, UUVs — ATR, identity, terminal guidance in GNSS-denied / EW. Previously co-founder & CEO of Grove (wound down 2026); Pocket Network ($18M raised, trillion+ API requests, $1B+ market cap). First mobile engineer at ID.me; led Payments at Capital One; Arc XP Mobile at The Washington Post.",
           "email": "arthur.sabintsev@gmail.com",
           "homeLocation": {
@@ -97,10 +105,7 @@
           "sameAs": [
             "https://linkedin.com/in/artsabintsev",
             "https://x.com/artsabintsev",
-            "https://github.com/ArtSabintsev",
-            "https://goldranger.xyz",
-            "https://modernintelligence.ai",
-            "https://pocket.network"
+            "https://github.com/ArtSabintsev"
           ]
         },
         "dateModified": "2026-12-09"
@@ -128,7 +133,6 @@
             --muted: #a3a3a3;
             --muted-soft: #737373;
             --gold: #d4af37;
-            --underline: rgba(212, 175, 55, 0.7);
             --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
             --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
         }
@@ -180,8 +184,7 @@
             opacity: 0.62;
             transition: opacity 0.7s var(--ease-out);
         }
-        .shell:has(.face-hit:hover) .backdrop img,
-        .shell:has(.face-hit:focus-visible) .backdrop img {
+        .shell:has(.face-hit:hover) .backdrop img {
             opacity: 0.78;
         }
 
@@ -230,10 +233,6 @@
             z-index: 5;
             cursor: pointer;
             border-radius: 0.75rem;
-        }
-        .face-hit:focus-visible {
-            outline: 2px solid var(--gold);
-            outline-offset: 4px;
         }
         @media (min-width: 768px) {
             .face-hit {
@@ -499,9 +498,9 @@
         <div class="grain"></div>
     </div>
 
-    <a class="face-hit" href="https://x.com/artsabintsev" target="_blank" rel="noopener noreferrer" aria-label="Arthur Sabintsev on X"></a>
+    <a class="face-hit" href="https://x.com/artsabintsev" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"></a>
 
-    <div class="content">
+    <main class="content">
         <header class="top">
             <div class="identity">
                 <h1>Arthur Sabintsev</h1>
@@ -510,13 +509,13 @@
         </header>
 
         <nav class="social" aria-label="Social">
-            <a href="https://linkedin.com/in/artsabintsev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="https://linkedin.com/in/artsabintsev" target="_blank" rel="me noopener noreferrer" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0z"/></svg>
             </a>
-            <a href="https://x.com/artsabintsev" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)">
+            <a href="https://x.com/artsabintsev" target="_blank" rel="me noopener noreferrer" aria-label="X (formerly Twitter)">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2H21.5l-7.5 8.57L22.5 22h-6.59l-5.17-6.76L5.2 22H1.93l8.03-9.17L1.5 2h6.75l4.67 6.18L18.24 2zm-1.16 18h1.8L7.01 3.89H5.08L17.08 20z"/></svg>
             </a>
-            <a href="https://github.com/ArtSabintsev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a href="https://github.com/ArtSabintsev" target="_blank" rel="me noopener noreferrer" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
             </a>
             <a href="mailto:arthur.sabintsev@gmail.com?subject=Hey%20from%20Sabintsev.com" aria-label="Email">
@@ -530,7 +529,7 @@
                 <a href="https://goldranger.xyz" target="_blank" rel="noopener noreferrer">Venture Studio</a>
             </nav>
         </footer>
-    </div>
+    </main>
 </div>
 <script>
 (function () {
@@ -550,6 +549,7 @@
     },
     highlights: [
       "Modern Intelligence COO — Sovereign onboard targeting for UAVs/USVs/UUVs (ATR, terminal guidance, GNSS-denied / EW); DoW contracts including AFSOC and SOCOM; $12M+ raised",
+      "Gold Ranger Ventures (Venture Studio) — studio LLC for investing, advising, and incubation",
       "Grove co-founder & CEO (wound down 2026); Pocket Network $18M raised, trillion+ API requests, $1B+ market cap",
       "Capital One — led Payments (2018–2022)",
       "Washington Post Arc XP Mobile — publishing SaaS (2015–2018)",
@@ -583,104 +583,102 @@
     };
   }
 
-  var ctx = navigator.modelContext;
-  var register = ctx.registerTool
-    ? function (tool) { return ctx.registerTool(tool); }
-    : ctx.provideContext
-      ? function (tool) {
-          return ctx.provideContext({ tools: [tool] });
-        }
-      : null;
-
-  if (!register) return;
-
-  register({
-    name: "get_profile",
-    description:
-      "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Venture Studio / Gold Ranger Ventures), and agent resource URLs.",
-    inputSchema: {
-      type: "object",
-      properties: {},
-      additionalProperties: false
-    },
-    annotations: { readOnlyHint: true },
-    execute: async function () {
-      return textResult({
-        name: PROFILE.name,
-        alternateNames: PROFILE.alternateNames,
-        role: PROFILE.role,
-        location: PROFILE.location,
-        languages: PROFILE.languages,
-        summary: PROFILE.summary,
-        education: PROFILE.education,
-        highlights: PROFILE.highlights,
-        site: PROFILE.site,
-        primary: {
-          modernIntelligence: PROFILE.links.modernIntelligence,
-          ventureStudio: PROFILE.links.ventureStudio,
-          fullBio: PROFILE.links.fullBio
-        },
-        agentResources: PROFILE.agentResources
-      });
-    }
-  });
-
-  register({
-    name: "get_contact",
-    description:
-      "Return public contact channels for Arthur Sabintsev (email and social profile URLs).",
-    inputSchema: {
-      type: "object",
-      properties: {},
-      additionalProperties: false
-    },
-    annotations: { readOnlyHint: true },
-    execute: async function () {
-      return textResult({
-        email: PROFILE.email,
-        mailto: "mailto:arthur.sabintsev@gmail.com?subject=Hey%20from%20Sabintsev.com",
-        social: {
-          linkedin: PROFILE.links.linkedin,
-          x: PROFILE.links.x,
-          github: PROFILE.links.github
-        }
-      });
-    }
-  });
-
-  register({
-    name: "list_links",
-    description:
-      "List primary outbound links from sabintsev.com (Modern Intelligence, Venture Studio) and optional social links.",
-    inputSchema: {
-      type: "object",
-      properties: {
-        includeSocial: {
-          type: "boolean",
-          description: "If true, include LinkedIn, X, GitHub, and email."
-        }
+  var TOOLS = [
+    {
+      name: "get_profile",
+      description:
+        "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Venture Studio / Gold Ranger Ventures), and agent resource URLs.",
+      inputSchema: {
+        type: "object",
+        properties: {},
+        additionalProperties: false
       },
-      additionalProperties: false
-    },
-    annotations: { readOnlyHint: true },
-    execute: async function (input) {
-      var out = {
-        primary: [
-          { name: "Modern Intelligence", url: PROFILE.links.modernIntelligence },
-          { name: "Venture Studio", url: PROFILE.links.ventureStudio }
-        ]
-      };
-      if (input && input.includeSocial) {
-        out.social = [
-          { name: "LinkedIn", url: PROFILE.links.linkedin },
-          { name: "X", url: PROFILE.links.x },
-          { name: "GitHub", url: PROFILE.links.github },
-          { name: "Email", url: "mailto:arthur.sabintsev@gmail.com?subject=Hey%20from%20Sabintsev.com" }
-        ];
+      annotations: { readOnlyHint: true },
+      execute: async function () {
+        return textResult({
+          name: PROFILE.name,
+          alternateNames: PROFILE.alternateNames,
+          role: PROFILE.role,
+          location: PROFILE.location,
+          languages: PROFILE.languages,
+          summary: PROFILE.summary,
+          education: PROFILE.education,
+          highlights: PROFILE.highlights,
+          site: PROFILE.site,
+          primary: {
+            modernIntelligence: PROFILE.links.modernIntelligence,
+            ventureStudio: PROFILE.links.ventureStudio,
+            fullBio: PROFILE.links.fullBio
+          },
+          agentResources: PROFILE.agentResources
+        });
       }
-      return textResult(out);
+    },
+    {
+      name: "get_contact",
+      description:
+        "Return public contact channels for Arthur Sabintsev (email and social profile URLs).",
+      inputSchema: {
+        type: "object",
+        properties: {},
+        additionalProperties: false
+      },
+      annotations: { readOnlyHint: true },
+      execute: async function () {
+        return textResult({
+          email: PROFILE.email,
+          mailto: "mailto:arthur.sabintsev@gmail.com?subject=Hey%20from%20Sabintsev.com",
+          social: {
+            linkedin: PROFILE.links.linkedin,
+            x: PROFILE.links.x,
+            github: PROFILE.links.github
+          }
+        });
+      }
+    },
+    {
+      name: "list_links",
+      description:
+        "List primary outbound links from sabintsev.com (Modern Intelligence, Venture Studio) and optional social links.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          includeSocial: {
+            type: "boolean",
+            description: "If true, include LinkedIn, X, GitHub, and email."
+          }
+        },
+        additionalProperties: false
+      },
+      annotations: { readOnlyHint: true },
+      execute: async function (input) {
+        var out = {
+          primary: [
+            { name: "Modern Intelligence", url: PROFILE.links.modernIntelligence },
+            { name: "Venture Studio", url: PROFILE.links.ventureStudio }
+          ]
+        };
+        if (input && input.includeSocial) {
+          out.social = [
+            { name: "LinkedIn", url: PROFILE.links.linkedin },
+            { name: "X", url: PROFILE.links.x },
+            { name: "GitHub", url: PROFILE.links.github },
+            { name: "Email", url: "mailto:arthur.sabintsev@gmail.com?subject=Hey%20from%20Sabintsev.com" }
+          ];
+        }
+        return textResult(out);
+      }
     }
-  });
+  ];
+
+  var ctx = navigator.modelContext;
+  if (typeof ctx.registerTool === "function") {
+    TOOLS.forEach(function (tool) {
+      ctx.registerTool(tool);
+    });
+  } else if (typeof ctx.provideContext === "function") {
+    ctx.provideContext({ tools: TOOLS });
+  }
 })();
 </script>
 </body>

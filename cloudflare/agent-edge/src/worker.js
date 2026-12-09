@@ -6,17 +6,28 @@
  */
 
 function linkHeader(pathname) {
-  const md = markdownAsset(pathname) || "/index.md";
-  return [
+  const md = markdownAsset(pathname);
+  const links = [
     '</.well-known/api-catalog>; rel="api-catalog"',
     '</llms.txt>; rel="alternate"; type="text/plain"; title="LLM summary"',
     '</llms-full.txt>; rel="alternate"; type="text/plain"; title="LLM full summary"',
     '</ai.txt>; rel="alternate"; type="text/plain"; title="AI usage guidance"',
-    `<${md}>; rel="alternate"; type="text/markdown"; title="Markdown"`,
+  ];
+  if (md) {
+    links.push(`<${md}>; rel="alternate"; type="text/markdown"; title="Markdown"`);
+  }
+  links.push(
     '</.well-known/agent-skills/index.json>; rel="describedby"; title="Agent Skills"',
     '</auth.md>; rel="describedby"; title="auth.md"',
-    '</sitemap.xml>; rel="describedby"; type="application/xml"; title="Sitemap"',
-  ].join(", ");
+    '</sitemap.xml>; rel="describedby"; type="application/xml"; title="Sitemap"'
+  );
+  return links.join(", ");
+}
+
+function shouldAttachDiscoveryLinks(response) {
+  if (response.status < 200 || response.status >= 300) return false;
+  const ct = (response.headers.get("Content-Type") || "").toLowerCase();
+  return ct.startsWith("text/") || ct.includes("json") || ct.includes("xml");
 }
 
 function wantsMarkdown(request) {
@@ -30,8 +41,11 @@ function wantsMarkdown(request) {
     let q = 1;
     for (const param of params) {
       if (param.startsWith("q=")) {
-        const n = Number(param.slice(2));
-        if (!Number.isNaN(n)) q = n;
+        const raw = param.slice(2).trim();
+        if (raw !== "") {
+          const n = Number(raw);
+          if (!Number.isNaN(n) && n >= 0 && n <= 1) q = n;
+        }
       }
     }
     if (type === "text/markdown" || type === "text/x-markdown") {
@@ -111,9 +125,9 @@ export default {
     try {
       const url = new URL(request.url);
 
-      // Markdown for Agents: homepage
-      const mdAsset =
-        request.method === "GET" ? markdownAsset(url.pathname) : null;
+      // Markdown for Agents: homepage (GET and HEAD)
+      const isRead = request.method === "GET" || request.method === "HEAD";
+      const mdAsset = isRead ? markdownAsset(url.pathname) : null;
       if (wantsMarkdown(request) && mdAsset) {
         const mdUrl = new URL(mdAsset, url.origin).toString();
         const mdRes = await fetchOrigin(mdUrl, {
@@ -136,7 +150,10 @@ export default {
               markdownTokens: estimateTokens(body),
               link: linkHeader(url.pathname),
             });
-            return new Response(body, { status: 200, headers });
+            return new Response(request.method === "HEAD" ? null : body, {
+              status: 200,
+              headers,
+            });
           }
         }
         // Fall through to HTML if markdown is unavailable
@@ -152,7 +169,9 @@ export default {
       });
 
       const headers = withAgentHeaders(response.headers, {
-        link: linkHeader(url.pathname),
+        link: shouldAttachDiscoveryLinks(response)
+          ? linkHeader(url.pathname)
+          : undefined,
       });
 
       if (url.pathname === "/.well-known/api-catalog") {
@@ -160,7 +179,6 @@ export default {
           "Content-Type",
           'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"'
         );
-        headers.delete("Content-Length");
       }
 
       if (url.pathname === "/index.md" || url.pathname.endsWith(".md")) {
