@@ -103,7 +103,7 @@
             "https://pocket.network"
           ]
         },
-        "dateModified": "2026-11-20"
+        "dateModified": "2026-12-09"
       },
       {
         "@context": "https://schema.org",
@@ -527,8 +527,7 @@
         <footer class="bottom">
             <nav class="actions" aria-label="Primary">
                 <a href="https://modernintelligence.ai" target="_blank" rel="noopener noreferrer">Modern Intelligence</a>
-                <a href="https://pocket.network" target="_blank" rel="noopener noreferrer">Pocket Network</a>
-                <a href="https://goldranger.xyz" target="_blank" rel="noopener noreferrer">Ventures</a>
+                <a href="https://goldranger.xyz" target="_blank" rel="noopener noreferrer">Venture Studio</a>
             </nav>
         </footer>
     </div>
@@ -561,8 +560,7 @@
     site: "https://sabintsev.com/",
     links: {
       modernIntelligence: "https://modernintelligence.ai",
-      pocketNetwork: "https://pocket.network",
-      ventures: "https://goldranger.xyz",
+      ventureStudio: "https://goldranger.xyz",
       linkedin: "https://linkedin.com/in/artsabintsev",
       x: "https://x.com/artsabintsev",
       github: "https://github.com/ArtSabintsev",
@@ -599,7 +597,7 @@
   register({
     name: "get_profile",
     description:
-      "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Pocket Network, ventures), and agent resource URLs.",
+      "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Venture Studio / Gold Ranger Ventures), and agent resource URLs.",
     inputSchema: {
       type: "object",
       properties: {},
@@ -619,8 +617,7 @@
         site: PROFILE.site,
         primary: {
           modernIntelligence: PROFILE.links.modernIntelligence,
-          pocketNetwork: PROFILE.links.pocketNetwork,
-          ventures: PROFILE.links.ventures,
+          ventureStudio: PROFILE.links.ventureStudio,
           fullBio: PROFILE.links.fullBio
         },
         agentResources: PROFILE.agentResources
@@ -654,7 +651,7 @@
   register({
     name: "list_links",
     description:
-      "List primary outbound links from sabintsev.com (Modern Intelligence, Pocket Network, ventures) and optional social links.",
+      "List primary outbound links from sabintsev.com (Modern Intelligence, Venture Studio) and optional social links.",
     inputSchema: {
       type: "object",
       properties: {
@@ -670,8 +667,7 @@
       var out = {
         primary: [
           { name: "Modern Intelligence", url: PROFILE.links.modernIntelligence },
-          { name: "Pocket Network", url: PROFILE.links.pocketNetwork },
-          { name: "Ventures", url: PROFILE.links.ventures }
+          { name: "Venture Studio", url: PROFILE.links.ventureStudio }
         ]
       };
       if (input && input.includeSocial) {

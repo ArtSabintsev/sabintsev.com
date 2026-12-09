@@ -12,8 +12,7 @@ Physicist · Engineer · Founder
 ## Primary links
 
 - [Modern Intelligence](https://modernintelligence.ai) — COO and Board Observer (since Sep 2026); Sovereign onboard targeting for UAVs, USVs, UUVs (ATR, identity, terminal guidance; GNSS-denied / EW)
-- [Pocket Network](https://pocket.network) — co-founded; decentralized RPC / data access (now stewarded by the Pocket Network Foundation)
-- [Gold Ranger Ventures](https://goldranger.xyz) — studio LLC (investing, advising, incubation)
+- [Venture Studio (Gold Ranger Ventures)](https://goldranger.xyz) — studio LLC (investing, advising, incubation)
 
 ## Snapshot
 

@@ -122,7 +122,7 @@ Washington DC–Baltimore area, United States
 ## Website
 - **URL:** [sabintsev.com](https://sabintsev.com)
 - **Type:** Personal homepage
-- **Content:** Portrait homepage. Links for Modern Intelligence, Pocket Network, and Ventures. Social icons (LinkedIn, X, GitHub, email)
+- **Content:** Portrait homepage. Links for Modern Intelligence and Venture Studio (Gold Ranger Ventures). Social icons (LinkedIn, X, GitHub, email)
 - **Agent files:** [llms.txt](https://sabintsev.com/llms.txt), [llms-full.txt](https://sabintsev.com/llms-full.txt), [ai.txt](https://sabintsev.com/ai.txt)
 - **Markdown:** [index.md](https://sabintsev.com/index.md) (also via `Accept: text/markdown` on `/`)
 - **API catalog (RFC 9727):** [/.well-known/api-catalog](https://sabintsev.com/.well-known/api-catalog)
