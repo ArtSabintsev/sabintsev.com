@@ -9,8 +9,8 @@
 const HTML_CSP = [
   "default-src 'self'",
   "script-src 'self' 'sha256-LloPcnVv62+UiypWzytXl2uno3prOInnwqjq/a8JtSE='",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
   "img-src 'self' data:",
   "connect-src 'self'",
   "frame-ancestors 'none'",
@@ -19,14 +19,18 @@ const HTML_CSP = [
   "object-src 'none'",
 ].join("; ");
 
-function linkHeader(pathname) {
+function linkHeader(pathname, { preloadHints = false } = {}) {
   const md = markdownAsset(pathname);
-  const links = [
+  const links = [];
+  if (preloadHints && isHomepage(pathname)) {
+    links.push('</fonts/plus-jakarta-sans-latin.woff2>; rel="preload"; as="font"; type="font/woff2"; crossorigin');
+  }
+  links.push(
     '</.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"',
     '</llms.txt>; rel="alternate"; type="text/plain"; title="LLM summary"',
     '</llms-full.txt>; rel="alternate"; type="text/plain"; title="LLM full summary"',
-    '</ai.txt>; rel="alternate"; type="text/plain"; title="AI usage guidance"',
-  ];
+    '</ai.txt>; rel="alternate"; type="text/plain"; title="AI usage guidance"'
+  );
   if (md) {
     links.push(`<${md}>; rel="alternate"; type="text/markdown"; title="Markdown"`);
   }
@@ -149,6 +153,9 @@ function isStaticAssetPath(pathname) {
 }
 
 function edgeCacheControl(pathname) {
+  if (pathname.startsWith("/fonts/") && pathname.endsWith(".woff2")) {
+    return "public, max-age=31536000, immutable";
+  }
   if (isStaticAssetPath(pathname)) {
     return "public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800";
   }
@@ -272,9 +279,10 @@ export default {
           : undefined,
       });
 
+      const respCt = (response.headers.get("Content-Type") || "").toLowerCase();
       const headers = withAgentHeaders(response.headers, {
         link: shouldAttachDiscoveryLinks(response)
-          ? linkHeader(url.pathname)
+          ? linkHeader(url.pathname, { preloadHints: respCt.includes("text/html") })
           : undefined,
       });
 
@@ -286,6 +294,8 @@ export default {
           );
         } else if (url.pathname.endsWith(".avif")) {
           headers.set("Content-Type", "image/avif");
+        } else if (url.pathname.endsWith(".woff2")) {
+          headers.set("Content-Type", "font/woff2");
         } else if (url.pathname === "/index.md" || url.pathname.endsWith(".md")) {
           const ct = headers.get("Content-Type") || "";
           if (!ct.includes("markdown") && !ct.includes("text/plain")) {

@@ -45,10 +45,8 @@
     <link rel="describedby" type="application/json" href="/.well-known/agent-skills/index.json" title="Agent Skills">
     <link rel="describedby" type="text/markdown" href="/auth.md" title="auth.md">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="/images/backdrop.avif" type="image/avif" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" href="/images/backdrop.avif" imagesrcset="/images/backdrop-640.avif 640w, /images/backdrop.avif 1024w" imagesizes="100vw" type="image/avif" fetchpriority="high">
 
     <script type="application/ld+json">
     {
@@ -140,6 +138,15 @@
     </script>
 
     <style>
+        @font-face {
+            font-family: "Plus Jakarta Sans";
+            font-style: normal;
+            font-weight: 400 600;
+            font-display: swap;
+            src: url("/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
         :root {
             --bg: #030303;
             --fg: #fafafa;
@@ -485,7 +492,7 @@
 <div class="shell">
     <div class="backdrop" aria-hidden="true">
         <picture>
-            <source srcset="/images/backdrop.avif" type="image/avif">
+            <source srcset="/images/backdrop-640.avif 640w, /images/backdrop.avif 1024w" sizes="100vw" type="image/avif">
             <img
                 src="/images/backdrop.jpg"
                 alt=""
