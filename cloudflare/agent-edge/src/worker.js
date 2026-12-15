@@ -142,6 +142,43 @@ function withAgentHeaders(headers, { contentType, markdownTokens, link } = {}) {
   return next;
 }
 
+const STATIC_ASSET_RE = /\.(?:avif|webp|jpe?g|png|gif|svg|ico|woff2?|css|js)$/i;
+
+function isStaticAssetPath(pathname) {
+  return STATIC_ASSET_RE.test(pathname);
+}
+
+function edgeCacheControl(pathname) {
+  if (isStaticAssetPath(pathname)) {
+    return "public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800";
+  }
+  return "public, max-age=300, s-maxage=600, stale-while-revalidate=86400";
+}
+
+function edgeCacheKey(url, variant) {
+  const keyUrl = new URL(url.toString());
+  if (variant) keyUrl.searchParams.set("__edge_variant", variant);
+  return new Request(keyUrl.toString(), { method: "GET" });
+}
+
+function putInEdgeCache(cache, key, response, ctx) {
+  if (!cache || !key || !response || response.status !== 200) return;
+  // Cloudflare Cache API ignores/skips entries with Vary: Accept; since cacheKey
+  // already partitions variants (?__edge_variant=html|md), strip Vary on the
+  // stored copy and re-attach Vary: Accept when serving homepage responses.
+  const storeHeaders = new Headers(response.headers);
+  storeHeaders.delete("Vary");
+  const storable = new Response(response.clone().body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers: storeHeaders,
+  });
+  const p = cache.put(key, storable).catch(() => {});
+  if (ctx && typeof ctx.waitUntil === "function") {
+    ctx.waitUntil(p);
+  }
+}
+
 /**
  * Fetch the zone origin (GitHub Pages). Same-zone Worker subrequests go to
  * origin rather than re-entering this script.
@@ -154,14 +191,34 @@ function fetchOrigin(url, init = {}) {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env, ctx) {
     try {
       const url = new URL(request.url);
-
-      // Markdown for Agents: homepage (GET and HEAD)
       const isRead = request.method === "GET" || request.method === "HEAD";
       const mdAsset = isRead ? markdownAsset(url.pathname) : null;
-      if (wantsMarkdown(request) && mdAsset) {
+      const negotiateMd = Boolean(mdAsset && wantsMarkdown(request));
+      const edgeCache = isRead && typeof caches !== "undefined" ? caches.default : null;
+      const cacheVariant = isHomepage(url.pathname) ? (negotiateMd ? "md" : "html") : "";
+      const cacheKey = edgeCache ? edgeCacheKey(url, cacheVariant) : null;
+
+      // Serve warm GET/HEAD hits directly from Cloudflare's edge cache instead of
+      // paying a ~150-200 ms origin round-trip to GitHub Pages on every request.
+      if (edgeCache && cacheKey) {
+        const cached = await edgeCache.match(cacheKey);
+        if (cached) {
+          const hitHeaders = new Headers(cached.headers);
+          hitHeaders.set("x-sabintsev-edge-cache", "HIT");
+          if (isHomepage(url.pathname)) appendVary(hitHeaders, "Accept");
+          return new Response(request.method === "HEAD" ? null : cached.body, {
+            status: cached.status,
+            statusText: cached.statusText,
+            headers: hitHeaders,
+          });
+        }
+      }
+
+      // Markdown for Agents: homepage (GET and HEAD)
+      if (negotiateMd) {
         const mdUrl = new URL(mdAsset, url.origin).toString();
         const mdRes = await fetchOrigin(mdUrl, {
           method: "GET",
@@ -169,6 +226,7 @@ export default {
             Accept: "*/*",
             "User-Agent": "sabintsev-agent-edge",
           },
+          cf: { cacheEverything: true, cacheTtl: 600 },
         });
 
         if (mdRes.ok) {
@@ -185,23 +243,33 @@ export default {
             });
             const bytes = new TextEncoder().encode(body).byteLength;
             headers.set("Content-Length", String(bytes));
+            headers.set("Cache-Control", edgeCacheControl(url.pathname));
+            headers.set("x-sabintsev-edge-cache", "MISS");
             applySecurityHeaders(headers, false);
-            return new Response(request.method === "HEAD" ? null : body, {
-              status: 200,
-              headers,
-            });
+            const fullRes = new Response(body, { status: 200, headers });
+            putInEdgeCache(edgeCache, cacheKey, fullRes, ctx);
+            if (request.method === "HEAD") {
+              return new Response(null, { status: 200, headers });
+            }
+            return fullRes;
           }
         }
         // Fall through to HTML if markdown is unavailable
       }
 
+      const originHeaders = new Headers(request.headers);
+      // Avoid upstream conditional 304 on edge-cache population so we store a 200.
+      if (edgeCache && isRead) {
+        originHeaders.delete("If-None-Match");
+        originHeaders.delete("If-Modified-Since");
+      }
       const response = await fetchOrigin(request.url, {
-        method: request.method,
-        headers: request.headers,
-        body:
-          request.method === "GET" || request.method === "HEAD"
-            ? undefined
-            : request.body,
+        method: isRead ? "GET" : request.method,
+        headers: originHeaders,
+        body: isRead ? undefined : request.body,
+        cf: isRead
+          ? { cacheEverything: true, cacheTtl: isStaticAssetPath(url.pathname) ? 604800 : 600 }
+          : undefined,
       });
 
       const headers = withAgentHeaders(response.headers, {
@@ -216,11 +284,17 @@ export default {
             "Content-Type",
             'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"'
           );
+        } else if (url.pathname.endsWith(".avif")) {
+          headers.set("Content-Type", "image/avif");
         } else if (url.pathname === "/index.md" || url.pathname.endsWith(".md")) {
           const ct = headers.get("Content-Type") || "";
           if (!ct.includes("markdown") && !ct.includes("text/plain")) {
             headers.set("Content-Type", "text/markdown; charset=utf-8");
           }
+        }
+        if (isRead) {
+          headers.set("Cache-Control", edgeCacheControl(url.pathname));
+          headers.set("x-sabintsev-edge-cache", "MISS");
         }
       }
 
@@ -232,11 +306,25 @@ export default {
       const finalCt = (headers.get("Content-Type") || "").toLowerCase();
       applySecurityHeaders(headers, finalCt.includes("text/html"));
 
-      return new Response(response.body, {
+      const fullRes = new Response(response.body, {
         status: response.status,
         statusText: response.statusText,
         headers,
       });
+      if (isRead && response.status === 200) {
+        putInEdgeCache(edgeCache, cacheKey, fullRes, ctx);
+      }
+      if (request.method === "HEAD") {
+        if (fullRes.body) {
+          try { await fullRes.body.cancel(); } catch {}
+        }
+        return new Response(null, {
+          status: fullRes.status,
+          statusText: fullRes.statusText,
+          headers,
+        });
+      }
+      return fullRes;
     } catch (err) {
       console.error("sabintsev agent-edge error:", err);
       return new Response("Bad Gateway", {

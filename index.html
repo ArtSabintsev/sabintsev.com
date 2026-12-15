@@ -47,6 +47,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="/images/backdrop.avif" type="image/avif" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
@@ -483,14 +484,17 @@
 <body>
 <div class="shell">
     <div class="backdrop" aria-hidden="true">
-        <img
-            src="/images/backdrop.jpg"
-            alt=""
-            width="1024"
-            height="768"
-            decoding="async"
-            fetchpriority="high"
-        >
+        <picture>
+            <source srcset="/images/backdrop.avif" type="image/avif">
+            <img
+                src="/images/backdrop.jpg"
+                alt=""
+                width="1024"
+                height="768"
+                decoding="async"
+                fetchpriority="high"
+            >
+        </picture>
         <div class="veil-top"></div>
         <div class="veil-bottom"></div>
     </div>
