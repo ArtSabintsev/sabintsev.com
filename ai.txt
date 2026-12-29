@@ -15,7 +15,7 @@ Personal homepage for Arthur Ariel Sabintsev (Washington DC-Baltimore). COO of [
 
 ## Venture Studio
 - [Gold Ranger Ventures](https://goldranger.xyz/) (founded 2011; formerly iOSConsultant.com): advisory, incubation, and early investments; 130+ shipped products across 15+ years; $28M+ raised across equity and token rounds. Contact: hello@goldranger.xyz.
-- Live studio projects: [Jewish Mythology](https://jewishmythology.com/), [OptOut.cash](https://optout.cash/), [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby), and [Phonetic Russian Keyboard](https://sabintsev.com/apps/phonetic-russian-keyboard/).
+- Live studio projects: [Jewish Mythology](https://jewishmythology.com/), [OptOut.cash](https://optout.cash/), [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby), and [Phonetic Russian Keyboard](https://goldranger.xyz/apps/phonetic-russian-keyboard/).
 
 ## Previously
 - [Grove](https://grove.city) (co-founder and CEO; wound down Aug 2026): built Pocket Network; final chapter focused on x402 agentic micropayments.

@@ -19,7 +19,7 @@ Physicist · Engineer · Founder
 - [Jewish Mythology](https://jewishmythology.com/) (Live): Jewish myths and folklore drawn from Midrash, Talmud, Zohar, and Apocrypha, searchable across primary sources.
 - [OptOut.cash](https://optout.cash/) (Live): Bitcoin valuation and market-structure tool tracking realized price, 200-week moving average, 4-year halving cycles, power-law trends, and live liquidation levels.
 - [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby) (Live): Free-to-play climbing game across 16 sculpted animal mountains.
-- [Phonetic Russian Keyboard](https://sabintsev.com/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
+- [Phonetic Russian Keyboard](https://goldranger.xyz/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
 
 ## Snapshot
 
