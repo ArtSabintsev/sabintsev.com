@@ -6,8 +6,8 @@
     <title>Privacy Policy - Breaker</title>
     <meta name="description" content="Privacy policy for Breaker - Bitcoin Wallet. Zero personal data collection, local Keychain storage, and built-in Tor.">
     <meta name="author" content="Arthur Ariel Sabintsev">
-    <meta name="theme-color" content="#0b0d10">
-    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#faf9f6">
+    <meta name="color-scheme" content="light">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Breaker">
@@ -26,7 +26,7 @@
     <link rel="icon" type="image/png" href="/apps/breaker/icon-64.png">
     <link rel="apple-touch-icon" href="/apps/breaker/apple-touch-icon.png">
     <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/apps/shared.css?v=2">
+    <link rel="stylesheet" href="/apps/shared.css?v=3">
 </head>
 <body>
     <header class="site-header">
@@ -108,17 +108,18 @@
                 <p>
                     To sync balances, estimate network fees (including public mempool fee-rate estimates from
                     <code>mempool.space</code> without sending wallet addresses or personal data), and broadcast signed
-                    transactions, Breaker connects to Bitcoin Mainnet Electrum or Esplora servers (or your own local
-                    Bitcoin node on Mac). Breaker routes wallet traffic through built-in Tor by default and falls back
-                    to encrypted TLS/HTTPS when Tor is unavailable on restricted networks.
+                    transactions, Breaker connects to verified Bitcoin Mainnet Electrum or Esplora servers (or your own
+                    local Bitcoin node on Mac). Wallet syncing uses encrypted TLS/HTTPS with automatic benchmarking and
+                    genesis-block verification, while built-in Tor warms up automatically in the background for outgoing
+                    transaction broadcasts and falls back seamlessly to encrypted TLS on restricted networks.
                 </p>
                 <p>
                     Bitcoin is a public, immutable ledger. Any transaction you sign and broadcast becomes permanently
                     public on the Bitcoin blockchain, including addresses, amounts, and fees. The Electrum or Esplora
-                    server you connect to can observe the queried wallet addresses (and your IP address if Tor is
-                    unavailable). If you choose to open a transaction or address in an external block explorer
-                    (<code>mempool.space</code>), that link opens in your browser under that service's own privacy
-                    policy.
+                    server you connect to can observe queried wallet addresses and your IP address during encrypted TLS
+                    syncing (and during broadcasts if Tor is unavailable on a restricted network). If you choose to open
+                    a transaction or address in an external block explorer (<code>mempool.space</code>), that link opens
+                    in your browser under that service's own privacy policy.
                 </p>
             </div>
         </section>

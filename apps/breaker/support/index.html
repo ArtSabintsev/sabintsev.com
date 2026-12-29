@@ -6,8 +6,8 @@
     <title>Support - Breaker</title>
     <meta name="description" content="Support, security guidance, and frequently asked questions for Breaker - Bitcoin Wallet.">
     <meta name="author" content="Arthur Ariel Sabintsev">
-    <meta name="theme-color" content="#0b0d10">
-    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#faf9f6">
+    <meta name="color-scheme" content="light">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Breaker">
@@ -26,7 +26,7 @@
     <link rel="icon" type="image/png" href="/apps/breaker/icon-64.png">
     <link rel="apple-touch-icon" href="/apps/breaker/apple-touch-icon.png">
     <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/apps/shared.css?v=2">
+    <link rel="stylesheet" href="/apps/shared.css?v=3">
 </head>
 <body>
     <header class="site-header">
@@ -87,9 +87,11 @@
                     <div class="faq-item">
                         <dt>How does built-in Tor and server routing work?</dt>
                         <dd>
-                            Breaker warms up embedded Tor automatically in the background and benchmarks verified Bitcoin
-                            Mainnet Electrum and Esplora servers to connect to the fastest responder. If your network blocks
-                            Tor, Breaker falls back to encrypted TLS/HTTPS and verifies the server's genesis block before syncing.
+                            Breaker syncs your wallet over encrypted TLS/HTTPS against verified Bitcoin Mainnet Electrum
+                            and Esplora servers with automatic benchmarking, seamless failover, and genesis-block
+                            verification before syncing. Built-in Tor warms up automatically in the background for
+                            outgoing transaction broadcasts, falling back seamlessly to encrypted TLS on restricted
+                            networks.
                         </dd>
                     </div>
                     <div class="faq-item">

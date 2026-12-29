@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Breaker - Private Self-Custody Bitcoin Wallet</title>
-    <meta name="description" content="Breaker is a native, self-custody Bitcoin wallet for iPhone, iPad, and Mac with Native SegWit (BIP84), built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta name="description" content="Breaker is a native, self-custody Bitcoin wallet for iPhone, iPad, and Mac with Native SegWit (BIP84), fast encrypted sync, built-in Tor broadcasts, multi-wallet support, and local on-device signing.">
     <meta name="author" content="Arthur Ariel Sabintsev">
-    <meta name="theme-color" content="#0b0d10">
-    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#faf9f6">
+    <meta name="color-scheme" content="light">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Breaker">
     <meta property="og:title" content="Breaker - Private Self-Custody Bitcoin Wallet">
-    <meta property="og:description" content="Own your Bitcoin with zero noise. Native SegWit, built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta property="og:description" content="Own your Bitcoin with zero noise. Native SegWit, fast encrypted sync, built-in Tor broadcasts, multi-wallet support, and local on-device signing.">
     <meta property="og:url" content="https://sabintsev.com/apps/breaker/">
     <meta property="og:image" content="https://sabintsev.com/apps/breaker/icon-1024.png">
     <meta property="og:image:width" content="1024">
@@ -20,13 +20,13 @@
     <meta property="og:image:alt" content="Breaker app icon">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Breaker - Private Self-Custody Bitcoin Wallet">
-    <meta name="twitter:description" content="Own your Bitcoin with zero noise. Native SegWit, built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta name="twitter:description" content="Own your Bitcoin with zero noise. Native SegWit, fast encrypted sync, built-in Tor broadcasts, multi-wallet support, and local on-device signing.">
     <meta name="twitter:image" content="https://sabintsev.com/apps/breaker/icon-1024.png">
     <link rel="canonical" href="https://sabintsev.com/apps/breaker/">
     <link rel="icon" type="image/png" href="/apps/breaker/icon-64.png">
     <link rel="apple-touch-icon" href="/apps/breaker/apple-touch-icon.png">
     <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/apps/shared.css?v=2">
+    <link rel="stylesheet" href="/apps/shared.css?v=3">
 </head>
 <body>
     <header class="site-header">
@@ -51,23 +51,39 @@
             </div>
             <div class="hero-copy">
                 <h1>Breaker</h1>
-                <p class="lede">Bitcoin, without the noise. Native self-custody wallet with built-in Tor.</p>
+                <p class="lede">Bitcoin, without the noise. Native self-custody wallet for iPhone, iPad, and Mac.</p>
             </div>
         </header>
 
         <ul class="facts" aria-label="App highlights">
             <li>iPhone, iPad, and Mac</li>
             <li>Non-Custodial</li>
-            <li>Built-In Tor</li>
+            <li>Built-In Tor Broadcasts</li>
             <li>Data Not Collected</li>
         </ul>
 
-        <section class="section" aria-labelledby="self-custody">
-            <h2 id="self-custody">Self-custody software</h2>
+        <section class="gallery" aria-label="App screenshots">
+            <div class="screenshots">
+                <figure class="screenshot-frame">
+                    <img src="/apps/breaker/screenshots/01-home.webp" width="660" height="1434" alt="Breaker wallet overview showing BTC and sats balance, Receive and Send actions, and recent transaction activity" decoding="async">
+                </figure>
+                <figure class="screenshot-frame">
+                    <img src="/apps/breaker/screenshots/02-receive.webp" width="660" height="1434" alt="Breaker Receive screen displaying a Native SegWit Bitcoin address QR code, formatted bc1q address, and copy controls" decoding="async">
+                </figure>
+                <figure class="screenshot-frame">
+                    <img src="/apps/breaker/screenshots/03-send.webp" width="660" height="1434" alt="Breaker Send screen with BTC and sats entry, address validation, live Fast, Standard, and Slow fee presets, and Review button" decoding="async">
+                </figure>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="about">
+            <h2 id="about">Own your Bitcoin</h2>
             <div class="section-body">
-                <p class="lead-statement">
-                    Your recovery phrase and private keys are generated and stored only in your device's local Keychain.
-                    Breaker never holds your funds, never sees your keys, and cannot recover a lost recovery phrase.
+                <p>
+                    Breaker is a native, self-custody Bitcoin wallet built for people who want full ownership of their
+                    keys&mdash;with zero accounts, zero analytics, zero ads, and no altcoin clutter. Generate or import
+                    Native SegWit wallets, switch cleanly between BTC and sats, and sign every transaction locally on
+                    your hardware.
                 </p>
             </div>
         </section>
@@ -81,8 +97,8 @@
                         <p>Native SegWit (BIP84) wallets with 24-word or 12-word BIP39 recovery phrases, optional BIP39 passphrases, and strictly local transaction signing.</p>
                     </article>
                     <article class="feature">
-                        <h3>Built-in Tor and routing</h3>
-                        <p>Embedded Tor warms up automatically in the background with encrypted TLS/HTTPS failover, verified Electrum and Esplora servers, and genesis-block checks.</p>
+                        <h3>Fast sync and built-in Tor</h3>
+                        <p>Fast encrypted TLS/HTTPS wallet syncing against verified Bitcoin Mainnet Electrum and Esplora servers, with built-in Tor for outgoing transaction broadcasts, seamless encrypted TLS failover, and automatic genesis-block verification.</p>
                     </article>
                     <article class="feature">
                         <h3>Clean, fast payments</h3>
@@ -96,12 +112,25 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="private">
-            <h2 id="private">Private by default</h2>
+        <section class="section" aria-labelledby="self-custody">
+            <h2 id="self-custody">Self-custody and privacy</h2>
             <div class="section-body">
+                <p class="lead-statement">
+                    Your recovery phrase and private keys are generated and stored only in your device's local Keychain.
+                    Breaker never holds your funds, never sees your keys, and cannot recover a lost recovery phrase.
+                </p>
                 <p>
                     No accounts, no analytics, no advertising SDKs, no altcoins, and no fiat price feeds. Third-party
                     keyboards are blocked app-wide, and recovery phrases are shielded from screen recording.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="requirements">
+            <h2 id="requirements">Compatibility</h2>
+            <div class="section-body">
+                <p>
+                    Requires iOS 27.0 or later on iPhone, iPadOS 27.0 or later on iPad, or macOS 14.0 or later on Mac.
                 </p>
             </div>
         </section>

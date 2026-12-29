@@ -47,39 +47,24 @@
   --accent-glow: rgba(92, 69, 158, 0.065);
 }
 
-/* Breaker: Obsidian Editorial dark canvas matching app UI (WCAG AA/AAA on #0b0d10) */
-html[data-app="breaker"] {
-  color-scheme: dark;
-  --bg: #0b0d10;
-  --surface: #14171c;
-  --ink: #f4f3ef;
-  --ink-2: #a8adb8;
-  --muted: #8b919d;
-  --rule: rgba(244, 243, 239, 0.1);
-  --rule-strong: rgba(244, 243, 239, 0.22);
-  --accent: #f7931a;
-  --accent-soft: rgba(247, 147, 26, 0.08);
-  --accent-line: rgba(247, 147, 26, 0.38);
-  --accent-glow: rgba(247, 147, 26, 0.085);
-}
-
-[data-app="breaker"] ::selection,
-[data-app="breaker"]::selection {
-  background: var(--accent);
-  color: #0b0d10;
+[data-app="breaker"] {
+  --accent: #b44800;
+  --accent-soft: rgba(180, 72, 0, 0.055);
+  --accent-line: rgba(180, 72, 0, 0.28);
+  --accent-glow: rgba(20, 19, 17, 0.032);
 }
 
 [data-app="breaker"] .brand img {
   box-shadow:
-    0 1px 3px rgba(0, 0, 0, 0.55),
-    0 0 0 1px rgba(255, 255, 255, 0.11);
+    0 1px 2px rgba(20, 19, 17, 0.14),
+    0 0 0 1px rgba(20, 19, 17, 0.1);
 }
 
 [data-app="breaker"] .hero-mark img {
   box-shadow:
-    0 1px 2px rgba(0, 0, 0, 0.5),
-    0 16px 36px -10px rgba(0, 0, 0, 0.72),
-    0 0 0 1px rgba(255, 255, 255, 0.11);
+    0 1px 2px rgba(20, 19, 17, 0.14),
+    0 12px 26px -10px rgba(20, 19, 17, 0.24),
+    0 0 0 1px rgba(20, 19, 17, 0.1);
 }
 
 *, *::before, *::after {
@@ -602,6 +587,35 @@ code {
   transform: translateX(2px);
 }
 
+/* App Store screenshot showcase */
+.gallery {
+  padding: clamp(1.85rem, 3.8vw, 2.65rem) 0;
+  border-top: 1px solid var(--rule);
+}
+
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.screenshot-frame {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  box-shadow:
+    0 1px 2px rgba(20, 19, 17, 0.08),
+    0 14px 32px -14px rgba(20, 19, 17, 0.28);
+}
+
+.screenshot-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* Footer */
 .site-footer {
   margin-top: auto;
@@ -686,6 +700,27 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: 0.65rem 1rem;
+  }
+
+  .screenshots {
+    display: flex;
+    gap: 0.9rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.75rem;
+    margin-bottom: -0.75rem;
+  }
+
+  .screenshots::-webkit-scrollbar {
+    display: none;
+  }
+
+  .screenshot-frame {
+    flex: 0 0 72%;
+    scroll-snap-align: start;
+    border-radius: 14px;
   }
 
   .feature-list {
