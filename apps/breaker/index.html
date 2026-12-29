@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaker - Private Self-Custody Bitcoin Wallet</title>
+    <meta name="description" content="Breaker is a native, self-custody Bitcoin wallet for iPhone, iPad, and Mac with Native SegWit (BIP84), built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta name="author" content="Arthur Ariel Sabintsev">
+    <meta name="theme-color" content="#f5f4f1">
+    <meta name="color-scheme" content="light">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Breaker">
+    <meta property="og:title" content="Breaker - Private Self-Custody Bitcoin Wallet">
+    <meta property="og:description" content="Own your Bitcoin with zero noise. Native SegWit, built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta property="og:url" content="https://sabintsev.com/apps/breaker/">
+    <meta property="og:image" content="https://sabintsev.com/apps/breaker/icon-1024.png">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Breaker app icon">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Breaker - Private Self-Custody Bitcoin Wallet">
+    <meta name="twitter:description" content="Own your Bitcoin with zero noise. Native SegWit, built-in Tor, multi-wallet support, and local on-device signing.">
+    <meta name="twitter:image" content="https://sabintsev.com/apps/breaker/icon-1024.png">
+    <link rel="canonical" href="https://sabintsev.com/apps/breaker/">
+    <link rel="icon" type="image/png" href="/apps/breaker/icon-64.png">
+    <link rel="apple-touch-icon" href="/apps/breaker/apple-touch-icon.png">
+    <style>
+:root {
+  --bg: #f5f4f1;
+  --surface: #ffffff;
+  --soft: #faf9f6;
+  --ink: #1a1714;
+  --ink-2: #3f3a34;
+  --muted: #6b6560;
+  --line: #e3e0da;
+  --accent: #c2590a;
+  --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --measure: 40rem;
+  --pad: 1.15rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { color-scheme: light; }
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: var(--ink-2);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+}
+a:link, a:visited, a:hover, a:active, a:focus { color: var(--ink-2); }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+  color: var(--ink);
+}
+
+.nav a:link, .nav a:visited, .nav a:hover, .nav a:active, .nav a:focus,
+.foot a:link, .foot a:visited, .foot a:hover, .foot a:active, .foot a:focus {
+  color: var(--muted);
+}
+.nav a:hover, .foot a:hover { color: var(--ink); }
+.nav a[aria-current="page"],
+.nav a[aria-current="page"]:link,
+.nav a[aria-current="page"]:visited,
+.nav a[aria-current="page"]:hover,
+.nav a[aria-current="page"]:active {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.brand:link, .brand:visited, .brand:hover, .brand:active {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.wrap {
+  max-width: calc(var(--measure) + 2rem);
+  margin: 0 auto;
+  padding: 1.25rem var(--pad) 2.75rem;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+  min-height: 2.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  display: block;
+}
+.brand .name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+.nav a {
+  display: inline-block;
+  padding: 0.45rem 0.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.45rem 1.35rem 1.65rem;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.hero img {
+  width: 64px;
+  height: 64px;
+  border-radius: 15px;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+  display: block;
+}
+.hero-copy h1 {
+  font-size: clamp(1.45rem, 4vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 0.25rem;
+  color: var(--ink);
+}
+.lede {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 1rem;
+  max-width: 36rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+.meta li {
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+}
+
+.notice {
+  margin-top: 1.15rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-size: 0.94rem;
+  color: var(--ink-2);
+}
+.notice strong { color: var(--ink); }
+
+.block {
+  margin-top: 1.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.block h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.block p {
+  margin: 0;
+  color: var(--ink);
+}
+.block p + p { margin-top: 0.6rem; }
+.block p.muted { color: var(--ink-2); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+.card {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.85rem 0.95rem;
+}
+.card h3 {
+  font-size: 0.94rem;
+  font-weight: 650;
+  color: var(--ink);
+  margin: 0 0 0.2rem;
+}
+.card p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.15rem;
+  margin-top: 0.65rem;
+  font-size: 0.95rem;
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  padding: 0 0.15rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.foot a { text-decoration: none; }
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 0.65rem 1rem;
+  }
+  .hero {
+    align-items: flex-start;
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header class="bar">
+            <a class="brand" href="/apps/breaker/">
+                <img src="/apps/breaker/icon-64.png" width="36" height="36" alt="">
+                <span class="name">Breaker</span>
+            </a>
+            <nav class="nav" aria-label="App pages">
+                <a href="/apps/breaker/" aria-current="page">Overview</a>
+                <a href="/apps/breaker/support/">Support</a>
+                <a href="/apps/breaker/privacy/">Privacy</a>
+                <a href="/apps/breaker/terms/">Terms</a>
+            </nav>
+        </header>
+
+        <main class="panel">
+            <div class="hero">
+                <img src="/apps/breaker/apple-touch-icon.png" width="64" height="64" alt="Breaker app icon">
+                <div class="hero-copy">
+                    <h1>Breaker</h1>
+                    <p class="lede">Bitcoin, without the noise. Native self-custody wallet with built-in Tor.</p>
+                </div>
+            </div>
+
+            <ul class="meta" aria-label="App highlights">
+                <li>iPhone, iPad, and Mac</li>
+                <li>Non-Custodial</li>
+                <li>Built-In Tor</li>
+                <li>Data Not Collected</li>
+            </ul>
+
+            <p class="notice">
+                <strong>Self-custody software:</strong> Your recovery phrase and private keys are generated and stored
+                only in your device's local Keychain. Breaker never holds your funds, never sees your keys, and cannot
+                recover a lost recovery phrase.
+            </p>
+
+            <section class="block" aria-labelledby="features">
+                <h2 id="features">Features</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>True self-custody</h3>
+                        <p>Native SegWit (BIP84) wallets with 24-word or 12-word BIP39 recovery phrases, optional BIP39 passphrases, and strictly local transaction signing.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Built-in Tor and routing</h3>
+                        <p>Embedded Tor warms up automatically in the background with encrypted TLS/HTTPS failover, verified Electrum and Esplora servers, and genesis-block checks.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Clean, fast payments</h3>
+                        <p>Fresh unused receive addresses, QR codes with BIP21 requests, auto-clearing clipboard copy, live fee presets, custom sat/vB control, and BTC/sats toggle.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Multi-wallet and security</h3>
+                        <p>Manage multiple independent wallets, export watch-only XPUB/ZPUB keys, and protect access with Face ID, Touch ID, passcode, and Privacy Shield.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="block" aria-labelledby="private">
+                <h2 id="private">Private by default</h2>
+                <p class="muted">
+                    No accounts, no analytics, no advertising SDKs, no altcoins, and no fiat price feeds. Third-party
+                    keyboards are blocked app-wide, and recovery phrases are shielded from screen recording.
+                </p>
+            </section>
+
+            <section class="block" aria-labelledby="support-legal">
+                <h2 id="support-legal">Support and legal</h2>
+                <p class="muted">
+                    Need assistance? Email
+                    <a href="mailto:arthur.sabintsev@gmail.com?subject=Breaker%20Support">arthur.sabintsev@gmail.com</a>.
+                    Never send your recovery phrase, private key, or passphrase in an email.
+                </p>
+                <div class="links-row">
+                    <a href="/apps/breaker/support/">Support and FAQ</a>
+                    <a href="/apps/breaker/privacy/">Privacy Policy</a>
+                    <a href="/apps/breaker/terms/">Terms of Use</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="foot">
+            <span>&copy; 2026 Arthur Sabintsev</span>
+            <nav aria-label="Footer navigation">
+                <a href="/apps/breaker/">Overview</a>
+                <a href="/apps/breaker/support/">Support</a>
+                <a href="/apps/breaker/privacy/">Privacy</a>
+                <a href="/apps/breaker/terms/">Terms</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

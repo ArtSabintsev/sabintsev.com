@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Phonetic Russian Keyboard</title>
+    <meta name="description" content="Support, setup instructions, and frequently asked questions for Phonetic Russian Keyboard on iPhone and iPad.">
+    <meta name="author" content="Arthur Ariel Sabintsev">
+    <meta name="theme-color" content="#f5f4f1">
+    <meta name="color-scheme" content="light">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Phonetic Russian Keyboard">
+    <meta property="og:title" content="Support - Phonetic Russian Keyboard">
+    <meta property="og:description" content="Setup help, layout notes, and contact for Phonetic Russian Keyboard.">
+    <meta property="og:url" content="https://sabintsev.com/apps/phonetic-russian-keyboard/support/">
+    <meta property="og:image" content="https://sabintsev.com/apps/phonetic-russian-keyboard/icon-1024.png">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Phonetic Russian Keyboard app icon">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Support - Phonetic Russian Keyboard">
+    <meta name="twitter:description" content="Setup help, layout notes, and contact for Phonetic Russian Keyboard.">
+    <meta name="twitter:image" content="https://sabintsev.com/apps/phonetic-russian-keyboard/icon-1024.png">
+    <link rel="canonical" href="https://sabintsev.com/apps/phonetic-russian-keyboard/support/">
+    <link rel="icon" type="image/png" href="/apps/phonetic-russian-keyboard/icon-64.png?v=8">
+    <link rel="apple-touch-icon" href="/apps/phonetic-russian-keyboard/apple-touch-icon.png?v=8">
+    <style>
+:root {
+  --bg: #f5f4f1;
+  --surface: #ffffff;
+  --soft: #faf9f6;
+  --ink: #1a1714;
+  --ink-2: #3f3a34;
+  --muted: #6b6560;
+  --line: #e3e0da;
+  --accent: #5c3d99;
+  --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --measure: 40rem;
+  --pad: 1.15rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { color-scheme: light; }
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: var(--ink-2);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+}
+a:link, a:visited, a:hover, a:active, a:focus { color: var(--ink-2); }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+  color: var(--ink);
+}
+
+.nav a:link, .nav a:visited, .nav a:hover, .nav a:active, .nav a:focus,
+.foot a:link, .foot a:visited, .foot a:hover, .foot a:active, .foot a:focus {
+  color: var(--muted);
+}
+.nav a:hover, .foot a:hover { color: var(--ink); }
+.nav a[aria-current="page"],
+.nav a[aria-current="page"]:link,
+.nav a[aria-current="page"]:visited,
+.nav a[aria-current="page"]:hover,
+.nav a[aria-current="page"]:active {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.brand:link, .brand:visited, .brand:hover, .brand:active {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.wrap {
+  max-width: calc(var(--measure) + 2rem);
+  margin: 0 auto;
+  padding: 1.25rem var(--pad) 2.75rem;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+  min-height: 2.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  display: block;
+}
+.brand .name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+.nav a {
+  display: inline-block;
+  padding: 0.45rem 0.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.45rem 1.35rem 1.65rem;
+}
+
+.panel > h1 {
+  font-size: clamp(1.5rem, 4vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+  color: var(--ink);
+}
+
+.lede {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 1.02rem;
+  max-width: 36rem;
+}
+
+.block {
+  margin-top: 1.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.block h2 {
+  margin: 0 0 0.45rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.block p {
+  margin: 0;
+  color: var(--ink);
+}
+.block p + p { margin-top: 0.6rem; }
+.block p.muted { color: var(--ink-2); }
+
+.block ol, .block ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+.block li { color: var(--ink); }
+.block li + li { margin-top: 0.38rem; }
+.block li::marker { color: var(--accent); }
+
+.qa { margin-top: 0.9rem; }
+.qa:first-of-type { margin-top: 0.25rem; }
+.qa dt {
+  margin: 0 0 0.12rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+.qa dd {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.97rem;
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  padding: 0 0.15rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.foot a { text-decoration: none; }
+
+@media (max-width: 600px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 0.65rem 1rem;
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header class="bar">
+            <a class="brand" href="/apps/phonetic-russian-keyboard/">
+                <img src="/apps/phonetic-russian-keyboard/icon-64.png?v=8" width="36" height="36" alt="">
+                <span class="name">Phonetic Russian Keyboard</span>
+            </a>
+            <nav class="nav" aria-label="App pages">
+                <a href="/apps/phonetic-russian-keyboard/">Overview</a>
+                <a href="/apps/phonetic-russian-keyboard/support/" aria-current="page">Support</a>
+                <a href="/apps/phonetic-russian-keyboard/privacy/">Privacy</a>
+                <a href="/apps/phonetic-russian-keyboard/terms/">Terms</a>
+            </nav>
+        </header>
+
+        <main class="panel">
+            <h1>Support</h1>
+            <p class="lede">Setup help, troubleshooting, and contact for Phonetic Russian Keyboard.</p>
+
+            <section class="block" aria-labelledby="enable">
+                <h2 id="enable">Enable the keyboard</h2>
+                <ol>
+                    <li>Install <strong>Phonetic Russian Keyboard</strong> from the App Store (requires iOS 17.0 or iPadOS 17.0 or later).</li>
+                    <li>
+                        Open <strong>Settings</strong> &rarr; <strong>General</strong> &rarr; <strong>Keyboard</strong>
+                        &rarr; <strong>Keyboards</strong> &rarr; <strong>Add New Keyboard&hellip;</strong> and select
+                        <strong>Phonetic RU</strong>. You can also follow the Setup tab inside the app.
+                    </li>
+                    <li>In any app with a text field, tap the <strong>globe</strong> key and select <strong>Phonetic RU</strong>.</li>
+                </ol>
+            </section>
+
+            <section class="block" aria-labelledby="faq">
+                <h2 id="faq">Common questions</h2>
+                <dl class="qa">
+                    <dt>Does the keyboard need "Allow Full Access"?</dt>
+                    <dd>
+                        No. Full Access is not requested and is not needed. The keyboard runs completely offline on
+                        your device and never transmits keystrokes.
+                    </dd>
+                </dl>
+                <dl class="qa">
+                    <dt>Where are ъ, ё, and ь?</dt>
+                    <dd>
+                        Hard sign (ъ/Ъ), ё/Ё, and soft sign (ь/Ь) sit on the top letter strip right above the main
+                        ЯВЕРТЫ letter rows so you can reach all 33 Russian letters without leaving the letter board.
+                    </dd>
+                </dl>
+                <dl class="qa">
+                    <dt>Why does the keyboard disappear in password fields?</dt>
+                    <dd>
+                        Apple restricts custom third-party keyboards in secure password fields across iOS and iPadOS.
+                        The system automatically switches back to the built-in keyboard for password entry.
+                    </dd>
+                </dl>
+                <dl class="qa">
+                    <dt>Can I practice before using it in Messages or Mail?</dt>
+                    <dd>
+                        Yes. Open the companion <strong>Phonetic RU</strong> app and switch to the <strong>Try It</strong>
+                        tab to practice typing on the dual-legend keyboard before enabling it system-wide.
+                    </dd>
+                </dl>
+            </section>
+
+            <section class="block" aria-labelledby="contact">
+                <h2 id="contact">Contact support</h2>
+                <p class="muted">
+                    Email
+                    <a href="mailto:arthur.sabintsev@gmail.com?subject=Phonetic%20Russian%20Keyboard%20Support">arthur.sabintsev@gmail.com</a>.
+                    Please include your device model, iOS or iPadOS version, and a short note about the issue.
+                </p>
+            </section>
+        </main>
+
+        <footer class="foot">
+            <span>&copy; 2026 Arthur Sabintsev</span>
+            <nav aria-label="Footer navigation">
+                <a href="/apps/phonetic-russian-keyboard/">Overview</a>
+                <a href="/apps/phonetic-russian-keyboard/support/">Support</a>
+                <a href="/apps/phonetic-russian-keyboard/privacy/">Privacy</a>
+                <a href="/apps/phonetic-russian-keyboard/terms/">Terms</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

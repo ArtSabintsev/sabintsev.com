@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Phonetic Russian Keyboard</title>
-    <meta name="description" content="Privacy policy for Phonetic Russian Keyboard. No data collection.">
+    <meta name="description" content="Privacy policy for Phonetic Russian Keyboard. No data collection, no Full Access, and completely offline.">
     <meta name="author" content="Arthur Ariel Sabintsev">
     <meta name="theme-color" content="#f5f4f1">
     <meta name="color-scheme" content="light">
-    <meta name="robots" content="index,follow">
+    <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Phonetic Russian Keyboard">
     <meta property="og:title" content="Privacy Policy - Phonetic Russian Keyboard">
@@ -26,19 +26,15 @@
     <link rel="icon" type="image/png" href="/apps/phonetic-russian-keyboard/icon-64.png?v=8">
     <link rel="apple-touch-icon" href="/apps/phonetic-russian-keyboard/apple-touch-icon.png?v=8">
     <style>
-/* Phonetic Russian Keyboard - Support + Privacy
-   Single shell. Inlined into both pages by build (see index.html / privacy/).
-   Cache-bust id: shell-20260808-c */
-
 :root {
   --bg: #f5f4f1;
   --surface: #ffffff;
+  --soft: #faf9f6;
   --ink: #1a1714;
   --ink-2: #3f3a34;
   --muted: #6b6560;
   --line: #e3e0da;
   --accent: #5c3d99;
-  --accent-hover: #47307a;
   --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --measure: 40rem;
   --pad: 1.15rem;
@@ -64,32 +60,20 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.14em;
 }
-/* Same color for all link states - no browser blue/purple visited */
-a:link,
-a:visited,
-a:hover,
-a:active,
-a:focus {
-  color: var(--ink-2);
-}
-a:hover {
-  text-decoration-thickness: 2px;
-}
+a:link, a:visited, a:hover, a:active, a:focus { color: var(--ink-2); }
+a:hover { text-decoration-thickness: 2px; }
 a:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
   border-radius: 2px;
   color: var(--ink);
 }
-/* Nav keeps its own palette (not “links”) */
-.nav a:link,
-.nav a:visited,
-.nav a:hover,
-.nav a:active,
-.nav a:focus {
+
+.nav a:link, .nav a:visited, .nav a:hover, .nav a:active, .nav a:focus,
+.foot a:link, .foot a:visited, .foot a:hover, .foot a:active, .foot a:focus {
   color: var(--muted);
 }
-.nav a:hover { color: var(--ink); }
+.nav a:hover, .foot a:hover { color: var(--ink); }
 .nav a[aria-current="page"],
 .nav a[aria-current="page"]:link,
 .nav a[aria-current="page"]:visited,
@@ -99,10 +83,7 @@ a:focus-visible {
   font-weight: 700;
   text-decoration: none;
 }
-.brand:link,
-.brand:visited,
-.brand:hover,
-.brand:active {
+.brand:link, .brand:visited, .brand:hover, .brand:active {
   color: var(--ink);
   text-decoration: none;
 }
@@ -113,7 +94,6 @@ a:focus-visible {
   padding: 1.25rem var(--pad) 2.75rem;
 }
 
-/* —— Header (identical on both pages) —— */
 .bar {
   display: flex;
   align-items: center;
@@ -134,10 +114,6 @@ a:focus-visible {
   letter-spacing: -0.02em;
   text-decoration: none;
 }
-.brand:hover {
-  color: var(--ink);
-  text-decoration: none;
-}
 .brand img {
   width: 36px;
   height: 36px;
@@ -151,38 +127,27 @@ a:focus-visible {
   white-space: nowrap;
 }
 
-/* Nav: plain text only. Current = darker + heavier. No pill, no underline. */
 .nav {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.55rem;
   flex-shrink: 0;
 }
 .nav a {
   display: inline-block;
-  padding: 0.5rem 0.35rem;
+  padding: 0.45rem 0.3rem;
   color: var(--muted);
   font-size: 0.9rem;
   font-weight: 500;
   text-decoration: none;
   line-height: 1.2;
 }
-.nav a:hover {
-  color: var(--ink);
-  text-decoration: none;
-}
-.nav a[aria-current="page"] {
-  color: var(--ink);
-  font-weight: 700;
-  text-decoration: none;
-}
 
-/* —— Document panel —— */
 .panel {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 12px;
-  padding: 1.45rem 1.3rem 1.6rem;
+  padding: 1.45rem 1.35rem 1.65rem;
 }
 
 .panel > h1 {
@@ -226,41 +191,38 @@ a:focus-visible {
 .block p + p { margin-top: 0.6rem; }
 .block p.muted { color: var(--ink-2); }
 
-.block ol,
 .block ul {
   margin: 0.3rem 0 0;
   padding-left: 1.2rem;
 }
 .block li { color: var(--ink); }
 .block li + li { margin-top: 0.38rem; }
-.block li::marker { color: var(--muted); }
+.block li::marker { color: var(--accent); }
 
-.hint {
-  margin: 0.65rem 0 0;
-  font-size: 0.92rem;
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  padding: 0 0.15rem;
+  font-size: 0.85rem;
   color: var(--muted);
 }
-
-.qa { margin-top: 0.9rem; }
-.qa:first-of-type { margin-top: 0.25rem; }
-.qa dt {
-  margin: 0 0 0.12rem;
-  font-weight: 650;
-  color: var(--ink);
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
 }
-.qa dd {
-  margin: 0;
-  color: var(--ink-2);
-  font-size: 0.98rem;
-}
+.foot a { text-decoration: none; }
 
-@media (max-width: 520px) {
+@media (max-width: 600px) {
   .bar {
     flex-wrap: wrap;
-    gap: 0.75rem 1rem;
+    gap: 0.65rem 1rem;
   }
 }
-
     </style>
 </head>
 <body>
@@ -271,64 +233,87 @@ a:focus-visible {
                 <span class="name">Phonetic Russian Keyboard</span>
             </a>
             <nav class="nav" aria-label="App pages">
-                <a href="/apps/phonetic-russian-keyboard/">Support</a>
+                <a href="/apps/phonetic-russian-keyboard/">Overview</a>
+                <a href="/apps/phonetic-russian-keyboard/support/">Support</a>
                 <a href="/apps/phonetic-russian-keyboard/privacy/" aria-current="page">Privacy</a>
+                <a href="/apps/phonetic-russian-keyboard/terms/">Terms</a>
             </nav>
         </header>
 
         <main class="panel">
             <h1>Privacy Policy</h1>
-            <p class="lede">This keyboard does not collect, store, or send what you type.</p>
-            <p class="when">Last updated: August 8, 2026</p>
+            <p class="lede">This keyboard does not collect, store, or transmit what you type.</p>
+            <p class="when">Last updated: December 28, 2026</p>
 
             <section class="block" aria-labelledby="about">
                 <h2 id="about">About the app</h2>
                 <p class="muted">
-                    Phonetic Russian Keyboard is a custom iOS keyboard and host app
-                    by Arthur Sabintsev.
+                    Phonetic Russian Keyboard ("the App") is a custom iOS and iPadOS keyboard extension and companion
+                    host app developed by Arthur Sabintsev.
                 </p>
             </section>
 
             <section class="block" aria-labelledby="collection">
                 <h2 id="collection">Data collection</h2>
-                <p>We do not collect personal data or keystrokes.</p>
+                <p>We do not collect, store, transmit, or sell personal data or keystrokes.</p>
                 <ul>
-                    <li>Full Access is not required.</li>
-                    <li>The keyboard does not use the network.</li>
-                    <li>No analytics, ads, or accounts.</li>
+                    <li>Full Access is not requested or required.</li>
+                    <li>The keyboard extension and companion app do not use the network.</li>
+                    <li>No analytics, advertising SDKs, telemetry, or user accounts.</li>
                 </ul>
             </section>
 
             <section class="block" aria-labelledby="use">
                 <h2 id="use">Data use</h2>
                 <p class="muted">
-                    Text goes only into the field you are typing in on your device.
-                    We never receive it.
+                    Typed text is inserted solely into the active text field on your device through Apple's iOS text
+                    input system. We never receive, log, or inspect anything you type. If you contact us by email for
+                    support, we use your email address only to reply to your message.
                 </p>
             </section>
 
             <section class="block" aria-labelledby="third">
                 <h2 id="third">Third parties</h2>
-                <p class="muted">No third-party tracking or analytics SDKs.</p>
+                <p class="muted">The App includes no third-party tracking, advertising, or analytics SDKs.</p>
+            </section>
+
+            <section class="block" aria-labelledby="retention">
+                <h2 id="retention">Data retention and deletion</h2>
+                <p class="muted">
+                    Because the App collects no personal data or keystrokes, we retain no app data about you. You can
+                    remove the keyboard in iOS or iPadOS Settings or uninstall the App at any time. If you email us for
+                    support, you may request deletion of your email correspondence at any time.
+                </p>
             </section>
 
             <section class="block" aria-labelledby="children">
-                <h2 id="children">Children</h2>
+                <h2 id="children">Children's privacy</h2>
                 <p class="muted">We collect no data from anyone, including children under 13.</p>
             </section>
 
             <section class="block" aria-labelledby="changes">
-                <h2 id="changes">Changes</h2>
-                <p class="muted">If this policy changes, we will update the date above.</p>
+                <h2 id="changes">Changes to this policy</h2>
+                <p class="muted">If this policy changes, we will post the updated version here and revise the date above.</p>
             </section>
 
             <section class="block" aria-labelledby="contact">
                 <h2 id="contact">Contact</h2>
                 <p class="muted">
+                    Arthur Sabintsev &mdash;
                     <a href="mailto:arthur.sabintsev@gmail.com?subject=Phonetic%20Russian%20Keyboard%20Privacy">arthur.sabintsev@gmail.com</a>
                 </p>
             </section>
         </main>
+
+        <footer class="foot">
+            <span>&copy; 2026 Arthur Sabintsev</span>
+            <nav aria-label="Footer navigation">
+                <a href="/apps/phonetic-russian-keyboard/">Overview</a>
+                <a href="/apps/phonetic-russian-keyboard/support/">Support</a>
+                <a href="/apps/phonetic-russian-keyboard/privacy/">Privacy</a>
+                <a href="/apps/phonetic-russian-keyboard/terms/">Terms</a>
+            </nav>
+        </footer>
     </div>
 </body>
 </html>
