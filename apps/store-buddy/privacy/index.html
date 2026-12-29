@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-app="store-buddy">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Store Buddy</title>
     <meta name="description" content="Privacy policy for Store Buddy. No personal data collection, no ads, and no third-party tracking.">
     <meta name="author" content="Arthur Ariel Sabintsev">
-    <meta name="theme-color" content="#f5f4f1">
+    <meta name="theme-color" content="#faf9f6">
     <meta name="color-scheme" content="light">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
@@ -25,304 +25,127 @@
     <link rel="canonical" href="https://sabintsev.com/apps/store-buddy/privacy/">
     <link rel="icon" type="image/png" href="/apps/store-buddy/icon-64.png">
     <link rel="apple-touch-icon" href="/apps/store-buddy/apple-touch-icon.png">
-    <style>
-:root {
-  --bg: #f5f4f1;
-  --surface: #ffffff;
-  --soft: #faf9f6;
-  --ink: #1a1714;
-  --ink-2: #3f3a34;
-  --muted: #6b6560;
-  --line: #e3e0da;
-  --accent: #0f8f7a;
-  --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --measure: 40rem;
-  --pad: 1.15rem;
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { color-scheme: light; }
-
-body {
-  min-height: 100dvh;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font);
-  font-size: 17px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
-}
-
-a {
-  color: var(--ink-2);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.14em;
-}
-a:link, a:visited, a:hover, a:active, a:focus { color: var(--ink-2); }
-a:hover { text-decoration-thickness: 2px; }
-a:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 3px;
-  border-radius: 2px;
-  color: var(--ink);
-}
-
-.nav a:link, .nav a:visited, .nav a:hover, .nav a:active, .nav a:focus,
-.foot a:link, .foot a:visited, .foot a:hover, .foot a:active, .foot a:focus {
-  color: var(--muted);
-}
-.nav a:hover, .foot a:hover { color: var(--ink); }
-.nav a[aria-current="page"],
-.nav a[aria-current="page"]:link,
-.nav a[aria-current="page"]:visited,
-.nav a[aria-current="page"]:hover,
-.nav a[aria-current="page"]:active {
-  color: var(--ink);
-  font-weight: 700;
-  text-decoration: none;
-}
-.brand:link, .brand:visited, .brand:hover, .brand:active {
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.wrap {
-  max-width: calc(var(--measure) + 2rem);
-  margin: 0 auto;
-  padding: 1.25rem var(--pad) 2.75rem;
-}
-
-.bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.1rem;
-  min-height: 2.5rem;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-width: 0;
-  color: var(--ink);
-  font-size: 0.95rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-}
-.brand img {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  flex-shrink: 0;
-  display: block;
-}
-.brand .name {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  flex-shrink: 0;
-}
-.nav a {
-  display: inline-block;
-  padding: 0.45rem 0.3rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-decoration: none;
-  line-height: 1.2;
-}
-
-.panel {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 1.45rem 1.35rem 1.65rem;
-}
-
-.panel > h1 {
-  font-size: clamp(1.5rem, 4vw, 1.75rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
-  margin: 0 0 0.4rem;
-  color: var(--ink);
-}
-
-.lede {
-  margin: 0;
-  color: var(--ink-2);
-  font-size: 1.02rem;
-  max-width: 36rem;
-}
-
-.when {
-  margin: 0.45rem 0 0;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.block {
-  margin-top: 1.35rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
-}
-.block h2 {
-  margin: 0 0 0.45rem;
-  font-size: 0.98rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  color: var(--ink);
-}
-.block p {
-  margin: 0;
-  color: var(--ink);
-}
-.block p + p { margin-top: 0.6rem; }
-.block p.muted { color: var(--ink-2); }
-
-.block ul {
-  margin: 0.3rem 0 0;
-  padding-left: 1.2rem;
-}
-.block li { color: var(--ink); }
-.block li + li { margin-top: 0.38rem; }
-.block li::marker { color: var(--accent); }
-
-.foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
-  margin-top: 1rem;
-  padding: 0 0.15rem;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-.foot nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-}
-.foot a { text-decoration: none; }
-
-@media (max-width: 520px) {
-  .bar {
-    flex-wrap: wrap;
-    gap: 0.65rem 1rem;
-  }
-}
-    </style>
+    <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/apps/shared.css">
 </head>
 <body>
-    <div class="wrap">
-        <header class="bar">
+    <header class="site-header">
+        <div class="container header-inner">
             <a class="brand" href="/apps/store-buddy/">
-                <img src="/apps/store-buddy/icon-64.png" width="36" height="36" alt="">
-                <span class="name">Store Buddy</span>
+                <img src="/apps/store-buddy/icon-64.png" width="28" height="28" alt="">
+                <span class="brand-name">Store Buddy</span>
             </a>
-            <nav class="nav" aria-label="App pages">
+            <nav class="site-nav" aria-label="App pages">
                 <a href="/apps/store-buddy/">Overview</a>
                 <a href="/apps/store-buddy/support/">Support</a>
                 <a href="/apps/store-buddy/privacy/" aria-current="page">Privacy</a>
                 <a href="/apps/store-buddy/terms/">Terms</a>
             </nav>
-        </header>
+        </div>
+    </header>
 
-        <main class="panel">
+    <main class="container page">
+        <header class="hero hero-doc">
             <h1>Privacy Policy</h1>
             <p class="lede">Store Buddy does not collect, sell, or share your personal data or shopping lists.</p>
-            <p class="when">Last updated: December 28, 2026</p>
+            <p class="doc-meta">Last updated: December 28, 2026</p>
+        </header>
 
-            <section class="block" aria-labelledby="about">
-                <h2 id="about">About the app</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="about">
+            <h2 id="about">About the app</h2>
+            <div class="section-body">
+                <p>
                     Store Buddy ("the App") is a shopping-list app for iPhone, iPad, and Mac developed by Arthur Sabintsev.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="collection">
-                <h2 id="collection">Data collection</h2>
-                <p>We do not collect, store on our own servers, transmit to third parties, or sell any personal data.</p>
+        <section class="section" aria-labelledby="collection">
+            <h2 id="collection">Data collection</h2>
+            <div class="section-body">
+                <p class="lead-statement">We do not collect, store on our own servers, transmit to third parties, or sell any personal data.</p>
                 <ul>
                     <li>No user accounts or sign-in to developer servers.</li>
                     <li>No analytics, telemetry, or crash-reporting SDKs.</li>
                     <li>No advertising networks or cross-app tracking.</li>
                 </ul>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="storage">
-                <h2 id="storage">On-device storage and optional iCloud sync</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="storage">
+            <h2 id="storage">On-device storage and optional iCloud sync</h2>
+            <div class="section-body">
+                <p>
                     Your stores, shopping items, saved staples, and app preferences are stored locally on your device
                     (including an Apple App Group container shared solely between Store Buddy, its Home Screen widgets,
                     and Siri/App Shortcuts).
                 </p>
-                <p class="muted">
+                <p>
                     If you enable synchronization in Settings, Store Buddy syncs your lists across your Apple devices
                     using Apple's iCloud Key-Value Storage tied to your personal Apple Account. We do not operate a
                     backend server and cannot view, access, or recover your iCloud data. Apple's handling of iCloud
                     data is governed by Apple's Privacy Policy.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="permissions">
-                <h2 id="permissions">Notifications and app update checks</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="permissions">
+            <h2 id="permissions">Notifications and app update checks</h2>
+            <div class="section-body">
+                <p>
                     If you allow notifications and keep <strong>Notifications</strong> enabled in Settings, Store Buddy
                     can deliver local notifications on your device when background iCloud sync updates stores from
                     another device. No push tokens or device identifiers are sent to us.
                 </p>
-                <p class="muted">
+                <p>
                     Store Buddy may periodically query Apple's public App Store lookup service to check whether a newer
                     version of the App is available. This lookup does not send your shopping lists or personal data.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="retention">
-                <h2 id="retention">Data control and deletion</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="retention">
+            <h2 id="retention">Data control and deletion</h2>
+            <div class="section-body">
+                <p>
                     You stay in full control of your data. You can edit or delete stores and items directly in the App,
                     disable iCloud sync in Settings, or remove the App from your device. If you email us for support,
                     we use your email address only to reply to your request.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="children">
-                <h2 id="children">Children's privacy</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="children">
+            <h2 id="children">Children's privacy</h2>
+            <div class="section-body">
+                <p>
                     We do not knowingly collect personal information from anyone, including children under 13.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="changes">
-                <h2 id="changes">Changes to this policy</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="changes">
+            <h2 id="changes">Changes to this policy</h2>
+            <div class="section-body">
+                <p>
                     If this policy changes, we will post the updated version here and revise the date above.
                 </p>
-            </section>
+            </div>
+        </section>
 
-            <section class="block" aria-labelledby="contact">
-                <h2 id="contact">Contact</h2>
-                <p class="muted">
+        <section class="section" aria-labelledby="contact">
+            <h2 id="contact">Contact</h2>
+            <div class="section-body">
+                <p>
                     Arthur Sabintsev &mdash;
                     <a href="mailto:arthur.sabintsev@gmail.com?subject=Store%20Buddy%20Privacy">arthur.sabintsev@gmail.com</a>
                 </p>
-            </section>
-        </main>
+            </div>
+        </section>
+    </main>
 
-        <footer class="foot">
+    <footer class="site-footer">
+        <div class="container footer-inner">
             <span>&copy; 2026 Arthur Sabintsev</span>
             <nav aria-label="Footer navigation">
                 <a href="/apps/store-buddy/">Overview</a>
@@ -330,7 +153,7 @@ a:focus-visible {
                 <a href="/apps/store-buddy/privacy/">Privacy</a>
                 <a href="/apps/store-buddy/terms/">Terms</a>
             </nav>
-        </footer>
-    </div>
+        </div>
+    </footer>
 </body>
 </html>
