@@ -47,6 +47,13 @@
   --accent-glow: rgba(92, 69, 158, 0.065);
 }
 
+[data-app="apps-index"] {
+  --accent: #141311;
+  --accent-soft: rgba(20, 19, 17, 0.045);
+  --accent-line: rgba(20, 19, 17, 0.28);
+  --accent-glow: rgba(20, 19, 17, 0.032);
+}
+
 [data-app="breaker"] {
   --accent: #b44800;
   --accent-soft: rgba(180, 72, 0, 0.055);
@@ -616,6 +623,137 @@ code {
   display: block;
 }
 
+/* Studio apps index catalog (open ruled rows, zero cards) */
+.app-list {
+  display: block;
+}
+
+.app-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  column-gap: clamp(1.25rem, 3vw, 1.85rem);
+  padding: clamp(1.65rem, 3.4vw, 2.25rem) 0;
+  border-top: 1px solid var(--rule);
+}
+
+.app-icon {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  align-self: start;
+  display: block;
+  margin-top: 0.1rem;
+  text-decoration: none;
+  border-radius: 16px;
+}
+
+.app-icon img {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgba(20, 19, 17, 0.12),
+    0 8px 20px -8px rgba(20, 19, 17, 0.2),
+    0 0 0 1px rgba(20, 19, 17, 0.09);
+}
+
+.app-head {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  min-width: 0;
+}
+
+.app-title {
+  font-size: clamp(1.1875rem, 2vw, 1.3125rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.app-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.app-title a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.2em;
+}
+
+.app-platforms {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: -0.01em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.app-summary {
+  grid-column: 2;
+  grid-row: 2;
+  margin-top: 0.45rem;
+  max-width: 40rem;
+  font-size: 0.96875rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+}
+
+.app-links {
+  grid-column: 2;
+  grid-row: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.4rem;
+  margin-top: 0.95rem;
+}
+
+.app-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.14rem;
+  transition: color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+
+.app-links a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+.app-links a.app-link-primary {
+  color: var(--ink);
+  border-bottom-color: var(--rule-strong);
+}
+
+.app-links a.app-link-primary::after {
+  content: "\2192";
+  color: var(--accent);
+  font-size: 0.9em;
+  transition: transform 0.18s var(--ease);
+}
+
+.app-links a.app-link-primary:hover {
+  border-bottom-color: var(--accent);
+}
+
+.app-links a.app-link-primary:hover::after {
+  transform: translateX(2px);
+}
+
 /* Footer */
 .site-footer {
   margin-top: auto;
@@ -732,6 +870,47 @@ code {
     padding-top: 1.25rem;
     border-top: 1px solid var(--rule);
   }
+
+  .app-row {
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 0.95rem;
+  }
+
+  .app-icon {
+    grid-row: 1;
+    align-self: center;
+    margin-top: 0;
+    border-radius: 13px;
+  }
+
+  .app-icon img {
+    width: 52px;
+    height: 52px;
+    border-radius: 13px;
+  }
+
+  .app-head {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.2rem;
+    align-self: center;
+  }
+
+  .app-platforms {
+    white-space: normal;
+  }
+
+  .app-summary {
+    grid-column: 1 / -1;
+    margin-top: 0.85rem;
+  }
+
+  .app-links {
+    grid-column: 1 / -1;
+    gap: 0.5rem 1.15rem;
+    margin-top: 0.85rem;
+  }
 }
 
 @media (max-width: 380px) {
@@ -751,11 +930,14 @@ code {
 @media (prefers-reduced-motion: reduce) {
   a,
   .link-list a,
-  .link-list a::after {
+  .link-list a::after,
+  .app-links a,
+  .app-links a.app-link-primary::after {
     transition: none;
   }
 
-  .link-list a:hover::after {
+  .link-list a:hover::after,
+  .app-links a.app-link-primary:hover::after {
     transform: none;
   }
 }

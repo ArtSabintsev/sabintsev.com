@@ -37,7 +37,7 @@ DNS-AID records are **not** in this repo (they live in the Cloudflare DNS zone).
 - `index.md`: markdown homepage (`Accept: text/markdown` via Worker)
 - `images/backdrop.jpg`, `images/og-card.jpg`, `images/apple-touch-icon.png`: EXIF-stripped portrait, 1200x630 social card, and touch icon
 - `favicon.ico`, `CNAME`, `.nojekyll`, `BingSiteAuth.xml`, `ecfca83172badb060b10d79a10df3e06.txt`: site root icons, Pages config, and search verification files
-- `apps/`: unlisted standalone App Store launch, Support, Privacy Policy, and Terms of Use pages for `store-buddy/`, `phonetic-russian-keyboard/`, and `breaker/` (`noindex, nofollow`, not linked from `index.html`, must stay publicly reachable for App Review)
+- `apps/`: unlisted studio index (`apps/index.html`) and standalone App Store launch, Support, Privacy Policy, and Terms of Use pages for `store-buddy/`, `phonetic-russian-keyboard/`, and `breaker/` (`noindex, nofollow`, not linked from `index.html`, must stay publicly reachable for App Review)
 - `llms.txt`, `llms-full.txt`, `ai.txt`: agent-readable public summary
 - `auth.md`: agent auth posture (public site; no OAuth on this origin)
 - `robots.txt`, `sitemap.xml`: crawl metadata and Content Signals
