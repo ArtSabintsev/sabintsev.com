@@ -8,7 +8,7 @@
 
 const HTML_CSP = [
   "default-src 'self'",
-  "script-src 'self' 'sha256-LloPcnVv62+UiypWzytXl2uno3prOInnwqjq/a8JtSE='",
+  "script-src 'self' 'sha256-kOq4EBe25uWdRlSOdyGsdNQwbNpnyqppw1kpMsQIM7A='",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
   "img-src 'self' data:",
@@ -205,7 +205,7 @@ export default {
       const mdAsset = isRead ? markdownAsset(url.pathname) : null;
       const negotiateMd = Boolean(mdAsset && wantsMarkdown(request));
       const edgeCache = isRead && typeof caches !== "undefined" ? caches.default : null;
-      const cacheVariant = isHomepage(url.pathname) ? (negotiateMd ? "md" : "html") : "";
+      const cacheVariant = isHomepage(url.pathname) ? (negotiateMd ? "md-v2" : "html-v2") : "";
       const cacheKey = edgeCache ? edgeCacheKey(url, cacheVariant) : null;
 
       // Serve warm GET/HEAD hits directly from Cloudflare's edge cache instead of
