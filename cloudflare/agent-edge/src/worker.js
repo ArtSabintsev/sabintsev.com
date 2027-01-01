@@ -205,7 +205,7 @@ export default {
       const mdAsset = isRead ? markdownAsset(url.pathname) : null;
       const negotiateMd = Boolean(mdAsset && wantsMarkdown(request));
       const edgeCache = isRead && typeof caches !== "undefined" ? caches.default : null;
-      const cacheVariant = isHomepage(url.pathname) ? (negotiateMd ? "md-v2" : "html-v2") : "";
+      const cacheVariant = isHomepage(url.pathname) ? (negotiateMd ? "md-v3" : "html-v3") : "";
       const cacheKey = edgeCache ? edgeCacheKey(url, cacheVariant) : null;
 
       // Serve warm GET/HEAD hits directly from Cloudflare's edge cache instead of
@@ -233,7 +233,6 @@ export default {
             Accept: "*/*",
             "User-Agent": "sabintsev-agent-edge",
           },
-          cf: { cacheEverything: true, cacheTtl: 600 },
         });
 
         if (mdRes.ok) {
@@ -274,8 +273,8 @@ export default {
         method: isRead ? "GET" : request.method,
         headers: originHeaders,
         body: isRead ? undefined : request.body,
-        cf: isRead
-          ? { cacheEverything: true, cacheTtl: isStaticAssetPath(url.pathname) ? 604800 : 600 }
+        cf: isRead && isStaticAssetPath(url.pathname)
+          ? { cacheEverything: true, cacheTtl: 604800 }
           : undefined,
       });
 
