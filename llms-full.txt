@@ -7,7 +7,7 @@ Arthur Ariel Sabintsev is a physicist, software engineer, and two-time founder b
 
 He is COO of [Modern Intelligence](https://modernintelligence.ai/). The product is **Sovereign**: onboard targeting software that manufacturers and integrators install on UAVs, USVs, UUVs, and other unmanned vehicles. Sovereign runs on the vehicle computer, detects, classifies, and tracks targets from onboard cameras, maintains identity when the picture breaks up, and runs terminal guidance into impact in GNSS-denied and EW conditions.
 
-He also runs [Gold Ranger Ventures](https://goldranger.xyz/), his private studio for advisory, incubation, and early investments (130+ shipped products since 2011; $28M+ raised across equity and token rounds; formerly iOSConsultant.com). Current live studio projects include [Jewish Mythology](https://jewishmythology.com/), [OptOut.cash](https://optout.cash/), and [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby).
+He also runs [Gold Ranger Ventures](https://goldranger.xyz/), his private studio for advisory, incubation, and early investments (130+ shipped products since 2011; $28M+ raised across equity and token rounds; formerly iOSConsultant.com).
 
 Previously he was co-founder and CEO of [Grove](https://grove.city) (wound down Aug 2026). His team built [Pocket Network](https://pocket.network) into a decentralized RPC infrastructure protocol ($18M raised, over a trillion API requests processed, $1B+ market cap on multiple occasions, still running via the Pocket Network Foundation). Grove's final chapter focused on agentic payments, letting AI agents and fans pay creators instantly with x402 micropayments.
 
@@ -27,13 +27,6 @@ Career path: physics research -> iOS engineering (Fueled, Shelby.tv) -> mobile l
 - **Scope:** Advisory, incubation, and early investments.
 - **Track record:** 130+ shipped products across 15+ years; $28M+ raised across equity and token rounds; $1B+ market cap built.
 - **Contact:** [hello@goldranger.xyz](mailto:hello@goldranger.xyz)
-
-### Live Studio Projects & Prior Incubations
-- [Jewish Mythology](https://jewishmythology.com/) (Live, 2026-present): Jewish myths and folklore drawn from Midrash, Talmud, Zohar, and Apocrypha, searchable across primary sources.
-- [OptOut.cash](https://optout.cash/) (Live, 2026-present): Plain-English Bitcoin valuation and market-structure tool tracking realized price, 200-week moving average, 4-year halving cycles, power-law trends, and live liquidation levels.
-- [Roblox: Extreme Zoo Obby](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby) (Live, 2026-present): Free-to-play climbing game across 16 sculpted animal mountains.
-- [Phonetic Russian Keyboard](https://goldranger.xyz/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
-- [Commander Spellbook](https://commanderspellbook.com) (Incubated and sold, 2020-2021): Combo search engine for Magic: The Gathering's Commander format.
 
 ## Career History
 

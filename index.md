@@ -14,13 +14,6 @@ Physicist · Engineer · Founder
 - [Modern Intelligence](https://modernintelligence.ai/): COO and Board Observer (since Sep 2026). Sovereign onboard targeting for UAVs, USVs, and UUVs (ATR, identity, terminal guidance; GNSS-denied / EW).
 - [Venture Studio (Gold Ranger Ventures)](https://goldranger.xyz/): private studio for advisory, incubation, and early investments since 2011 (130+ shipped products, $28M+ raised across equity and token rounds; contact hello@goldranger.xyz).
 
-## Live studio projects
-
-- [Jewish Mythology](https://jewishmythology.com/) (Live): Jewish myths and folklore drawn from Midrash, Talmud, Zohar, and Apocrypha, searchable across primary sources.
-- [OptOut.cash](https://optout.cash/) (Live): Bitcoin valuation and market-structure tool tracking realized price, 200-week moving average, 4-year halving cycles, power-law trends, and live liquidation levels.
-- [Extreme Zoo Obby on Roblox](https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby) (Live): Free-to-play climbing game across 16 sculpted animal mountains.
-- [Phonetic Russian Keyboard](https://goldranger.xyz/apps/phonetic-russian-keyboard/) (Live, iOS): Free on-device ЯВЕРТЫ phonetic Cyrillic keyboard.
-
 ## Snapshot
 
 - **Education:** M.Sc. Experimental Nuclear Physics, The George Washington University (2008-2011); B.S. Biophysics, The George Washington University (2004-2008); research at Jefferson Lab, University of Glasgow, and UMMC medical physics.

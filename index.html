@@ -85,7 +85,7 @@
               "url": "https://goldranger.xyz/"
             }
           ],
-          "description": "Physicist, engineer, and two-time founder. Left a funded experimental nuclear physics PhD track to build software products. COO of Modern Intelligence, maker of Sovereign onboard targeting software for UAVs, USVs, and UUVs in GNSS-denied and EW conditions. Founder of Gold Ranger Ventures (130+ shipped products since 2011; current live projects include Jewish Mythology, OptOut.cash, and Extreme Zoo Obby on Roblox). Previously co-founder and CEO of Grove (wound down Aug 2026) and Pocket Network ($18M raised, trillion+ API requests, $1B+ market cap). Earlier roles at Capital One (Payments), The Washington Post (Arc XP Mobile), and ID.me (first mobile engineer).",
+          "description": "Physicist, engineer, and two-time founder. Left a funded experimental nuclear physics PhD track to build software products. COO of Modern Intelligence, maker of Sovereign onboard targeting software for UAVs, USVs, and UUVs in GNSS-denied and EW conditions. Founder of Gold Ranger Ventures (130+ shipped products since 2011). Previously co-founder and CEO of Grove (wound down Aug 2026) and Pocket Network ($18M raised, trillion+ API requests, $1B+ market cap). Earlier roles at Capital One (Payments), The Washington Post (Arc XP Mobile), and ID.me (first mobile engineer).",
           "email": "arthur.sabintsev@gmail.com",
           "homeLocation": {
             "@type": "Place",
@@ -555,22 +555,18 @@
     },
     highlights: [
       "Modern Intelligence COO: Sovereign onboard targeting for UAVs, USVs, and UUVs (ATR, terminal guidance, GNSS-denied / EW); DoW contracts including AFSOC and SOCOM; $12M+ raised",
-      "Gold Ranger Ventures (Venture Studio): advisory, incubation, and early investments since 2011 (130+ shipped products, $28M+ raised across equity and token rounds; current live projects: Jewish Mythology, OptOut.cash, and Extreme Zoo Obby on Roblox)",
+      "Gold Ranger Ventures (Venture Studio): advisory, incubation, and early investments since 2011 (130+ shipped products, $28M+ raised across equity and token rounds)",
       "Grove co-founder and CEO (wound down Aug 2026); Pocket Network ($18M raised, trillion+ API requests, $1B+ market cap)",
       "Capital One: led Mobile Payments and Mobile Platform (2018-2022)",
       "The Washington Post Arc XP Mobile: publishing SaaS (2015-2018)",
       "ID.me: first mobile engineer; helped raise the $10M Series A (2013-2015)",
-      "Open source and apps: Siren/Harpy, FontBlaster, Zephyr, Guitar, Phonetic Russian Keyboard"
+      "Open source: Siren/Harpy, FontBlaster, Zephyr, Guitar"
     ],
     email: "arthur.sabintsev@gmail.com",
     site: "https://sabintsev.com/",
     links: {
       modernIntelligence: "https://modernintelligence.ai/",
       ventureStudio: "https://goldranger.xyz/",
-      jewishMythology: "https://jewishmythology.com/",
-      optout: "https://optout.cash/",
-      extremeZooObby: "https://www.roblox.com/games/90389753201607/Extreme-Zoo-Obby",
-      phoneticRussianKeyboard: "https://goldranger.xyz/apps/phonetic-russian-keyboard/",
       linkedin: "https://linkedin.com/in/artsabintsev",
       x: "https://x.com/artsabintsev",
       github: "https://github.com/ArtSabintsev",
@@ -597,7 +593,7 @@
     {
       name: "get_profile",
       description:
-        "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Gold Ranger Ventures, live projects), and agent resource URLs.",
+        "Return Arthur Sabintsev's public profile: name, role, summary, primary destinations (Modern Intelligence, Gold Ranger Ventures), and agent resource URLs.",
       inputSchema: {
         type: "object",
         properties: {},
@@ -618,10 +614,6 @@
           primary: {
             modernIntelligence: PROFILE.links.modernIntelligence,
             ventureStudio: PROFILE.links.ventureStudio,
-            jewishMythology: PROFILE.links.jewishMythology,
-            optout: PROFILE.links.optout,
-            extremeZooObby: PROFILE.links.extremeZooObby,
-            phoneticRussianKeyboard: PROFILE.links.phoneticRussianKeyboard,
             fullBio: PROFILE.links.fullBio
           },
           agentResources: PROFILE.agentResources
@@ -653,7 +645,7 @@
     {
       name: "list_links",
       description:
-        "List primary outbound links from sabintsev.com (Modern Intelligence, Venture Studio, live studio projects) and optional social links.",
+        "List primary outbound links from sabintsev.com (Modern Intelligence, Venture Studio) and optional social links.",
       inputSchema: {
         type: "object",
         properties: {
@@ -669,11 +661,7 @@
         var out = {
           primary: [
             { name: "Modern Intelligence", url: PROFILE.links.modernIntelligence },
-            { name: "Venture Studio (Gold Ranger Ventures)", url: PROFILE.links.ventureStudio },
-            { name: "Jewish Mythology", url: PROFILE.links.jewishMythology },
-            { name: "OptOut.cash", url: PROFILE.links.optout },
-            { name: "Extreme Zoo Obby (Roblox)", url: PROFILE.links.extremeZooObby },
-            { name: "Phonetic Russian Keyboard", url: PROFILE.links.phoneticRussianKeyboard }
+            { name: "Venture Studio (Gold Ranger Ventures)", url: PROFILE.links.ventureStudio }
           ]
         };
         if (input && input.includeSocial) {
